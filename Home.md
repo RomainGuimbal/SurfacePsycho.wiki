@@ -15,6 +15,8 @@ Supported entities are :
 *Note that each Blender object only contains one of those. Each patch/segment has its object.*
 
 ### Export button
-N pannel > Edit > SurfacePsycho > Quick export. This creates a file in the folder of the blend file. If the blend file never been saved, it exports in the temp folder (the default path for renders). 
+N pannel > Edit > SurfacePsycho > Quick export
+
+This creates a file in the folder of the blend file. If the blend file never been saved, it exports in the temp folder (the default path for renders). 
 
 ##
