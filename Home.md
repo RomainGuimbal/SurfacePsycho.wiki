@@ -37,3 +37,12 @@ N pannel > Edit > SurfacePsycho > Quick export
 This creates a file in the folder of the blend file. If the blend file never been saved, it exports in the temp folder (the default path for renders). 
 
 ## Tips for better workflow
+The use of GeometryNodes on meshes makes possible to benefit from many addons and vanilla blender tools : 
+* [EdgeFlow addon](https://github.com/BenjaminSauder/EdgeFlow)
+* LoopTools addon (Shipped with Blender)
+* The sculpt mode
+
+If you know some GeometryNodes, also do rot hesitate to modify the nodes to your liking. An important part of it is labeled and modular so can be understood and reused. The logic strongly relies on the indices of control geometry.
+
+
+Enjoy and share your work !
