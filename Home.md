@@ -1,4 +1,4 @@
-# SurfacePsycho Blender addon
+# SurfacePsycho Blender addon Documentation
 
 ## Concept
 The addon is based on a set of GeometryNodes modifiers and tools to use on specific mesh objets.
