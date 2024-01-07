@@ -42,6 +42,7 @@ The use of GeometryNodes on meshes makes possible to benefit from many addons an
 * LoopTools addon (Shipped with Blender)
 * The sculpt mode and proportional editing
 * (Work in progress : Collection instancing) 
+*Deforming modifiers
 
 If you know some GeometryNodes, also do rot hesitate to modify the nodes to your liking. An important part of it is labeled and modular so can be understood and reused. The logic strongly relies on the indices of control geometry.
 
