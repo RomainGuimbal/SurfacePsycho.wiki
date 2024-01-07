@@ -2,7 +2,7 @@
 
 ## Concept
 The addon is based on a set of GeometryNodes modifiers and tools to use on specific mesh objets.
-If properly used, the geometry of thoses objects can then be read by by the addon to expprt as .Step files. Thoses files can then be imported in any CAD software! 
+If properly used, the geometry of thoses objects is then read by the addon exporter to produce .Step files. Thoses files can then be imported in any CAD software!
 
 ## Add surfaces and curves
 Supported entities are :
