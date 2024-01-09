@@ -10,11 +10,15 @@ Install it like any addon and click "Add assets path" to add the addon assets as
 ![Capture d’écran 2023-11-10 1914491](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/6feab73f-c3b1-4c2e-9eeb-09e8047a659f)
 
 ## Add surfaces and curves
+SurfacePsycho custom primitives are present in the `shift+A` menu as well as in the asset browser.
+![Capture d’écran 2023-11-10 191141](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/6c87b0b5-bf57-49e1-b056-77dc0570447a)
+
 Supported entities are :
 * Bi-cubic bezier patches
 * Flat patches
 * Bezier segments of any order
 
+Bi-quadratic patch primitive is in fact a bicubic patch controlled by a simpler grid. It cannot export as bi-quadratic. Same limitation when adding a linear sweep or straighten modifier.
 
 ## Modify and connect
 
