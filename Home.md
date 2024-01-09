@@ -48,9 +48,8 @@ Blender standard bezier curves can't be exported. (A converter is planned for a 
 *Note that each Blender object only contains one of those. Each patch/segment has its object.*
 
 ### Export button
-N panel > Edit > SurfacePsycho > Quick export
-
-This creates a file in the folder of the blend file. If the blend file never been saved, it exports in the temp folder (the default path for renders). 
+`N panel > Edit > SurfacePsycho > Quick export`
+Quick export creates a file in the same folder as your blend file. If the blend file never been saved, it exports in the temp folder (the default path for renders).
 
 ## Tips for better workflow
 The use of GeometryNodes on meshes makes possible to benefit from many addons and vanilla blender tools : 
