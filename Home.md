@@ -7,7 +7,7 @@ If properly used, the geometry of those objects is then read by the addon export
 
 ## Setup
 Install it like any addon and click "Add assets path" to add the addon assets as a new asset library.
-![Capture d’écran 2023-11-10 1914491|555x240, 10%](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/6feab73f-c3b1-4c2e-9eeb-09e8047a659f)
+![Capture d’écran 2023-11-10 1914491](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/6feab73f-c3b1-4c2e-9eeb-09e8047a659f)
 
 ## Add surfaces and curves
 Supported entities are :
