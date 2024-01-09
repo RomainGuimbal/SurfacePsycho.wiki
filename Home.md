@@ -7,16 +7,19 @@ If properly used, the geometry of those objects is then read by the addon export
 
 ## Setup
 Install it like any addon and click "Add assets path" to add the addon assets as a new asset library.
+
 ![Capture d’écran 2023-11-10 1914491](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/6feab73f-c3b1-4c2e-9eeb-09e8047a659f)
 
 ## Add surfaces and curves
 SurfacePsycho custom primitives are present in the `shift+A` menu as well as in the asset browser.
+
 ![Capture d’écran 2023-11-10 191141](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/6c87b0b5-bf57-49e1-b056-77dc0570447a)
 
 Supported entities are :
 * Bi-cubic bezier patches
 * Flat patches
 * Bezier segments of any order
+*Note that each Blender object only contains one entity. Each patch/segment has its object.*
 
 Bi-quadratic patch primitive is in fact a bicubic patch controlled by a simpler grid. It cannot export as bi-quadratic. Same limitation when adding a linear sweep or straighten modifier.
 
@@ -27,6 +30,7 @@ The modifier stack is decomposed in 3 parts :
 *1 : The control grid deformers
 *2 : The Patch meshing (converts the grid to the patch)
 *3 : Others (mirror and combs for the moment)
+
 ![Capture d’écran 2023-11-11 164556](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/06ac9d77-25f0-427e-ba8b-578eb571fee2)
 
 ### Mirror modifier
@@ -44,8 +48,6 @@ SurfacePsycho exports its geometric entities as **.STEP** files.
 Note : If you are not familiar with mechanical or product design industry and wonder what is this format, you probably don't need it. All other Blender exporting formats can export SurfacePsycho entities as standard meshes.
 
 Blender standard bezier curves can't be exported. (A converter is planned for a future release)
-
-*Note that each Blender object only contains one of those. Each patch/segment has its object.*
 
 ### Export button
 `N panel > Edit > SurfacePsycho > Quick export`
