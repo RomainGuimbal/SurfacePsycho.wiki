@@ -1,8 +1,13 @@
 # SurfacePsycho Blender addon Documentation
 
 ## Concept
-The addon is based on a set of GeometryNodes modifiers and tools to use on specific mesh objets.
-If properly used, the geometry of thoses objects is then read by the addon exporter to produce .Step files. Thoses files can then be imported in any CAD software!
+The addon is based on a set of GeometryNodes modifiers and tools to use on specific mesh objects.
+If properly used, the geometry of those objects is then read by the addon exporter to produce .Step files. Those files can then be imported in any CAD software!
+![Surface Psycho simply explained](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/1c2f17b8-cf11-4e87-af30-346958bcf929)
+
+## Setup
+Install it like any addon and click "Add assets path" to add the addon assets as a new asset library.
+![Capture d’écran 2023-11-10 1914491](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/6feab73f-c3b1-4c2e-9eeb-09e8047a659f)
 
 ## Add surfaces and curves
 Supported entities are :
@@ -13,14 +18,21 @@ Supported entities are :
 
 ## Modify and connect
 
-### Mirror modifier
-As symetry is important in product design, mirror modifier is well supported by SurfacePsycho entities.
-However there are important things to note : 
-* the mirror modifier(s) needs to be in part 3 of the modifier stack (see screenshot) 
-* Merge option can cause issues at export 
-* Bissect and UV settings are not supported 
+### Modifiers order
+The modifier stack is decomposed in 3 parts :
+1 : The control grid deformers
+2 : The Patch meshing (converts the grid to the patch)
+3 : Others (mirror and combs for the moment)
+![Capture d’écran 2023-11-11 164556](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/06ac9d77-25f0-427e-ba8b-578eb571fee2)
 
-Appart from that, you can stack as may as you want with several axis enabled and make beautiful patterns 🤩 
+### Mirror modifier
+As symmetry is important in product design, mirror modifier is well supported by SurfacePsycho entities.
+However there are important things to note : 
+* the mirror modifier(s) needs to be in part 3 of the modifier stack (see screenshot above) 
+* Merge option can cause issues at export 
+* Bisect and UV settings are not supported 
+
+Apart from that, you can stack as may as you want with several axis enabled and make beautiful patterns 🤩 
 
 ## Export
 SurfacePsycho exports its geometric entities as **.STEP** files. 
@@ -32,7 +44,7 @@ Blender standard bezier curves can't be exported. (A converter is planned for a 
 *Note that each Blender object only contains one of those. Each patch/segment has its object.*
 
 ### Export button
-N pannel > Edit > SurfacePsycho > Quick export
+N panel > Edit > SurfacePsycho > Quick export
 
 This creates a file in the folder of the blend file. If the blend file never been saved, it exports in the temp folder (the default path for renders). 
 
