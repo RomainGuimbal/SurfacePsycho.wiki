@@ -20,9 +20,9 @@ Supported entities are :
 
 ### Modifiers order
 The modifier stack is decomposed in 3 parts :
-1 : The control grid deformers
-2 : The Patch meshing (converts the grid to the patch)
-3 : Others (mirror and combs for the moment)
+*1 : The control grid deformers
+*2 : The Patch meshing (converts the grid to the patch)
+*3 : Others (mirror and combs for the moment)
 ![Capture d’écran 2023-11-11 164556](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/06ac9d77-25f0-427e-ba8b-578eb571fee2)
 
 ### Mirror modifier
