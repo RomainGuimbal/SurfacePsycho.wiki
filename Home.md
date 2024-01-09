@@ -3,7 +3,6 @@
 ## Concept
 The addon is based on a set of GeometryNodes modifiers and tools to use on specific mesh objects.
 If properly used, the geometry of those objects is then read by the addon exporter to produce .Step files. Those files can then be imported in any CAD software!
-![Surface Psycho simply explained](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/1c2f17b8-cf11-4e87-af30-346958bcf929)
 
 ## Setup
 Install it like any addon and click "Add assets path" to add the addon assets as a new asset library.
@@ -62,6 +61,3 @@ The use of GeometryNodes on meshes makes possible to benefit from many addons an
 *Deforming modifiers
 
 If you know some GeometryNodes, also do rot hesitate to modify the nodes to your liking. An important part of it is labeled and modular so can be understood and reused. The logic strongly relies on the indices of control geometry.
-
-
-Enjoy and share your work !
