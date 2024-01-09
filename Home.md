@@ -9,6 +9,11 @@ Install it like any addon and click "Add assets path" to add the addon assets as
 
 ![Capture d’écran 2023-11-10 1914491](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/6feab73f-c3b1-4c2e-9eeb-09e8047a659f)
 
+You should find a new Asset library in your asset browser
+
+![Capture d’écran 2024-01-09 180442](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/d2bd4853-f1f2-4459-a729-aa50d667aa21)
+
+
 ## Add surfaces and curves
 SurfacePsycho custom primitives are present in the `shift+A` menu as well as in the asset browser.
 
