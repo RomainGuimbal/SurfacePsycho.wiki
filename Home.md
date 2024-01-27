@@ -18,14 +18,17 @@ SurfacePsycho custom primitives are present in the `shift+A` menu as well as in 
 
 <img src="https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/6c87b0b5-bf57-49e1-b056-77dc0570447a" width="400">
 
-Supported entities are :
+## Supported entities
 * Bi-cubic bezier patches
 * Flat patches
 * Bezier segments of any order
 
-_Note that each Blender object only contains one entity. Each patch/segment has its object._
+_Note : Bi-quadratic patch primitive is in fact a bicubic patch controlled by a 3x3 grid. It cannot export as bi-quadratic. Same limitation when adding a linear sweep or straighten modifier._
 
-Bi-quadratic patch primitive is in fact a bicubic patch controlled by a simpler grid. It cannot export as bi-quadratic. Same limitation when adding a linear sweep or straighten modifier.
+## Rules on entities
+* 1 Blender object = 1 SurfacePsycho entity
+* New entity can be made from scratch by adding the right modifiers to any mesh.
+* Meshes can be split by pressing `P`, [Reorder Index](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Reorder-Index-%5BTool-&-Modifier%5D) tool might be needed
 
 # Modify and connect them
 
