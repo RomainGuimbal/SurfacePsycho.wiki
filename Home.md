@@ -38,6 +38,16 @@ The modifier stack is decomposed in 3 parts :
 <img src="https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/06ac9d77-25f0-427e-ba8b-578eb571fee2" width="400">
 
 ## Modifiers and Tools list
+### For bi-cubic Patches
+* Patch Continuities
+* [Reorder Index](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Reorder-Index-%5BTool-&-Modifier%5D)
+* Auto Midpoints Linear
+* Straighten Rows
+
+### For Any Order Curves
+### For Flat Patches
+### For several types
+(WIP)
 
 
 ## Blender default modifiers you can use
