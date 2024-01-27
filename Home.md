@@ -4,10 +4,10 @@ The geometry of those objects is then read by the addon exporter to produce .Ste
 
 # Content
 * [Setup](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Setup)
-* [Add surfaces and curves]
-* [Modify and connect them](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Home/_edit#modify-and-connect-them)
+* [Add surfaces and curves](https://github.com/RomainGuimbal/SurfacePsycho/wiki#add-surfaces-and-curves)
+* [Modify and connect them](https://github.com/RomainGuimbal/SurfacePsycho/wiki#modify-and-connect-them)
 * [Export](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Export)
-* [Tips for better workflow]
+* [Tips for better workflow](https://github.com/RomainGuimbal/SurfacePsycho/wiki#tips-for-better-workflow)
 
 
 
