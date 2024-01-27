@@ -29,7 +29,7 @@ Bi-quadratic patch primitive is in fact a bicubic patch controlled by a simpler 
 
 # Modify and connect them
 
-### Modifiers order
+## Modifiers order
 The modifier stack is decomposed in 3 parts :
 * 1 : The control grid deformers
 * 2 : The Patch meshing (converts the grid to the patch)
@@ -37,8 +37,15 @@ The modifier stack is decomposed in 3 parts :
 
 <img src="https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/06ac9d77-25f0-427e-ba8b-578eb571fee2" width="400">
 
+## Modifiers and Tools list
+
+
+## Blender default modifiers you can use
+Any deform modifiers (which do not modify vertex indexing) works in part 1 of the stack (e.g. Displace modifier). It simply deforms the control geometry.
+
+In part 3 of the stack however, you can use only the following modifiers (except if you don't care about step export) :
 ### Mirror modifier
-As symmetry is important in product design, standard mirror modifier is well supported by SurfacePsycho entities.
+As symmetry is important in product design, standard mirror modifier is well supported on all entities.
 However there are important things to note : 
 * the mirror modifier(s) needs to be placed in part 3 of the stack (see screenshot above) 
 * Merge option can cause issues at export 
