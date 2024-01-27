@@ -14,7 +14,7 @@ The geometry of those objects is then read by the addon exporter to produce .Ste
 
 
 # Add surfaces and curves
-SurfacePsycho custom primitives are present in the `shift+A` menu as well as in the asset browser.
+SurfacePsycho primitives are present in the `shift+A` menu as well as in the asset browser.
 
 <img src="https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/6c87b0b5-bf57-49e1-b056-77dc0570447a" width="400">
 
