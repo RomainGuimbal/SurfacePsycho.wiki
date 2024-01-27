@@ -4,10 +4,12 @@ The geometry of those objects is then read by the addon exporter to produce .Ste
 
 # Content
 * [Setup](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Setup)
-* Add surfaces and curves
-* Modify and connect them
+* [Add surfaces and curves]
+* [Modify and connect them](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Home/_edit#modify-and-connect-them)
 * [Export](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Export)
-* Tips for better workflow
+* [Tips for better workflow]
+
+
 
 
 
@@ -20,7 +22,8 @@ Supported entities are :
 * Bi-cubic bezier patches
 * Flat patches
 * Bezier segments of any order
-*Note that each Blender object only contains one entity. Each patch/segment has its object.*
+
+_Note that each Blender object only contains one entity. Each patch/segment has its object._
 
 Bi-quadratic patch primitive is in fact a bicubic patch controlled by a simpler grid. It cannot export as bi-quadratic. Same limitation when adding a linear sweep or straighten modifier.
 
