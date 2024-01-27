@@ -1,17 +1,15 @@
-# SurfacePsycho Blender addon Documentation
-
-## Concept
-The addon is based on a set of GeometryNodes modifiers and tools to use on specific mesh objects.
+# Concept
+SurfacePsycho is based on a set of GeometryNodes modifiers and tools to use on specific mesh objects.
 If properly used, the geometry of those objects is then read by the addon exporter to produce .Step files. Those files can then be imported in any CAD software!
 
-## Setup
-Install it like any addon and click "Add assets path" to add the addon assets as a new asset library.
+# Content
+* Setup
+* Add surfaces and curves
+* Modify and connect them
+* [Export](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Export)
+* Tips for better workflow
 
-<img src="https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/6feab73f-c3b1-4c2e-9eeb-09e8047a659f" width="400">
 
-You should find a new Asset library in your asset browser
-
-<img src="https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/d2bd4853-f1f2-4459-a729-aa50d667aa21" width="400">
 
 ## Add surfaces and curves
 SurfacePsycho custom primitives are present in the `shift+A` menu as well as in the asset browser.
@@ -26,7 +24,7 @@ Supported entities are :
 
 Bi-quadratic patch primitive is in fact a bicubic patch controlled by a simpler grid. It cannot export as bi-quadratic. Same limitation when adding a linear sweep or straighten modifier.
 
-## Modify and connect
+## Modify and connect them
 
 ### Modifiers order
 The modifier stack is decomposed in 3 parts :
@@ -37,15 +35,14 @@ The modifier stack is decomposed in 3 parts :
 <img src="https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/06ac9d77-25f0-427e-ba8b-578eb571fee2" width="400">
 
 ### Mirror modifier
-As symmetry is important in product design, mirror modifier is well supported by SurfacePsycho entities.
+As symmetry is important in product design, standard mirror modifier is well supported by SurfacePsycho entities.
 However there are important things to note : 
-* the mirror modifier(s) needs to be in part 3 of the modifier stack (see screenshot above) 
+* the mirror modifier(s) needs to be placed in part 3 of the stack (see screenshot above) 
 * Merge option can cause issues at export 
 * Bisect and UV settings are not supported 
 
 Apart from that, you can stack as may as you want with several axis enabled and make beautiful patterns 🤩 
 
-## [Export](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Export)
 
 ## Tips for better workflow
 The use of GeometryNodes on meshes makes possible to benefit from many addons and vanilla blender tools : 
@@ -55,4 +52,4 @@ The use of GeometryNodes on meshes makes possible to benefit from many addons an
 * (Work in progress : Collection instancing) 
 *Deforming modifiers
 
-If you know some GeometryNodes, also do rot hesitate to modify the nodes to your liking. An important part of it is labeled and modular so can be understood and reused. The logic strongly relies on the indices of control geometry.
+If you know some GeometryNodes, also do not hesitate to modify the nodes to your liking. An important part of it is labeled and modular so can be understood and reused. The logic strongly relies on the indices of control geometry.
