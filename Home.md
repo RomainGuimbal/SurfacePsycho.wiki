@@ -45,7 +45,7 @@ However there are important things to note :
 
 Apart from that, you can stack as may as you want with several axis enabled and make beautiful patterns 🤩 
 
-
+## [Export](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Export)
 
 ## Tips for better workflow
 The use of GeometryNodes on meshes makes possible to benefit from many addons and vanilla blender tools : 
