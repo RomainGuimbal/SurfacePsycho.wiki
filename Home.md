@@ -28,7 +28,7 @@ _Note : Bi-quadratic patch primitive is in fact a bicubic patch controlled by a 
 ## Rules on entities
 * 1 Blender object = 1 SurfacePsycho entity
 * New entity can be made from scratch by adding the right modifiers to any mesh.
-* Meshes can be split by pressing `P`, [Reorder Index](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Reorder-Index-%5BTool-&-Modifier%5D) tool might be needed
+* Meshes can be split by pressing `P`, [Reorder Index](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Reorder-Index-%5BTool-&-Modifier%5D) tool might then be needed
 
 # Modify and connect them
 
