@@ -1,4 +1,3 @@
-## Export
 SurfacePsycho exports its geometric entities as **.STEP** files. 
 
 Note : If you are not familiar with mechanical or product design industry and wonder what is this format, you probably don't need it. All other Blender exporting formats can export SurfacePsycho entities as standard meshes.
