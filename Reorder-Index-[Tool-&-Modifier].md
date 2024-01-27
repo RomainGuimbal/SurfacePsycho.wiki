@@ -6,3 +6,5 @@ SP surfaces are dependent to a specific index order to work, so this tool reorde
 Apply it once after : 
 * Separating two grids from the same mesh objects
 * Making a grid from a subdivided quad or any manually made grid
+
+As a consequence this simplifies greatly the workflow, especially if you want to convert your subsurf models to SurfacePsycho
