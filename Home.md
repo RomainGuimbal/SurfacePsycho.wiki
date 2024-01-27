@@ -11,7 +11,7 @@ The geometry of those objects is then read by the addon exporter to produce .Ste
 
 
 
-## Add surfaces and curves
+# Add surfaces and curves
 SurfacePsycho custom primitives are present in the `shift+A` menu as well as in the asset browser.
 
 <img src="https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/6c87b0b5-bf57-49e1-b056-77dc0570447a" width="400">
@@ -24,7 +24,7 @@ Supported entities are :
 
 Bi-quadratic patch primitive is in fact a bicubic patch controlled by a simpler grid. It cannot export as bi-quadratic. Same limitation when adding a linear sweep or straighten modifier.
 
-## Modify and connect them
+# Modify and connect them
 
 ### Modifiers order
 The modifier stack is decomposed in 3 parts :
@@ -44,7 +44,7 @@ However there are important things to note :
 Apart from that, you can stack as may as you want with several axis enabled and make beautiful patterns 🤩 
 
 
-## Tips for better workflow
+# Tips for better workflow
 The use of GeometryNodes on meshes makes possible to benefit from many addons and vanilla blender tools : 
 * [EdgeFlow addon](https://github.com/BenjaminSauder/EdgeFlow)
 * LoopTools addon (Shipped with Blender)
