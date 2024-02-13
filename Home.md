@@ -19,10 +19,12 @@ SurfacePsycho primitives are present in the `shift+A` menu as well as in the ass
 <img src="https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/6c87b0b5-bf57-49e1-b056-77dc0570447a" width="400">
 
 ## Supported entities
-* Bi-cubic bezier patches
-* Flat patches
-* Bezier segments of any order
-* Cubic bezier chains
+| Entity |   Icon & color |
+|---|---|
+| Bi-cubic bezier patches  | ![Bicubic Primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/a9c76de6-a101-4602-83dd-448d9dd33f84)  |
+| Flat patches  | ![flat primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/a9921279-1aaf-49c6-9929-6a28a3beee5e)  |
+| Bezier segments of any order  |  ![AOC Primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/1f957c05-d63a-4070-b137-00af5f81a2f8) |
+| Cubic bezier chains  | ![Chain Primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/58b8d1f0-a8c3-4b69-8afd-6a00f30aecc4)  |
 
 In development : Patches of any order
 
