@@ -21,12 +21,12 @@ SurfacePsycho primitives are present in the `shift+A` menu as well as in the ass
 ## Supported entities
 | Entity |   Icon & color |
 |---|---|
-| Bi-cubic bezier patches  | ![Bicubic Primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/a9c76de6-a101-4602-83dd-448d9dd33f84)  |
-| Flat patches  | ![flat primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/a9921279-1aaf-49c6-9929-6a28a3beee5e)  |
-| Bezier segments of any order  |  ![AOC Primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/1f957c05-d63a-4070-b137-00af5f81a2f8) |
-| Cubic bezier chains  | ![Chain Primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/58b8d1f0-a8c3-4b69-8afd-6a00f30aecc4)  |
+| Bi-cubic Bezier Patch  | ![Bicubic Primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/a9c76de6-a101-4602-83dd-448d9dd33f84)  |
+| Flat Patch  | ![flat primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/a9921279-1aaf-49c6-9929-6a28a3beee5e)  |
+| Any Order Bezier Segment |  ![AOC Primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/1f957c05-d63a-4070-b137-00af5f81a2f8) |
+| Cubic Bezier Chain  | ![Chain Primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/58b8d1f0-a8c3-4b69-8afd-6a00f30aecc4)  |
 
-In development : Patches of any order
+In development : Any Order Patch
 
 _Note : You may find a "Bi-quadratic patch" in the add menu. It is in fact a bicubic patch controlled by a 3x3 grid. It cannot export as bi-quadratic. Same limitation when adding a linear sweep or straighten modifier._
 
