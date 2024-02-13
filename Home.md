@@ -22,8 +22,10 @@ SurfacePsycho primitives are present in the `shift+A` menu as well as in the ass
 * Bi-cubic bezier patches
 * Flat patches
 * Bezier segments of any order
+* Cubic bezier chains
+In development : Patches of any order
 
-_Note : Bi-quadratic patch primitive is in fact a bicubic patch controlled by a 3x3 grid. It cannot export as bi-quadratic. Same limitation when adding a linear sweep or straighten modifier._
+_Note : You may find a "Bi-quadratic patch" in the add menu. It is in fact a bicubic patch controlled by a 3x3 grid. It cannot export as bi-quadratic. Same limitation when adding a linear sweep or straighten modifier._
 
 ## Rules on entities
 * 1 Blender object = 1 SurfacePsycho entity
