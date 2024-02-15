@@ -35,7 +35,7 @@ _Note : You may find a "Bi-quadratic patch" in the add menu. It is in fact a bic
 * New entity can be made from scratch by adding the right modifiers to any mesh.
 * Meshes can be split by pressing `P`, [Reorder Index](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Reorder-Index-%5BTool-&-Modifier%5D) tool might then be needed
 
-# Modify and connect them
+# Modify and connect
 
 ## Modifiers order
 The modifier stack is decomposed in 3 parts :
@@ -71,6 +71,8 @@ However there are important things to note :
 
 Apart from that, you can stack as may as you want with several axis enabled and make beautiful patterns 🤩 
 
+## Smooth shading
+Applying smooth shading works like on any mesh object. (Smooth shading is actually enabled if the first point of the control grid is shaded smooth)
 
 # Tips for better workflow
 The use of GeometryNodes on meshes makes possible to benefit from many addons and vanilla blender tools : 
