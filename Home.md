@@ -47,21 +47,29 @@ The modifier stack is decomposed in 3 parts :
 
 ## Modifiers and Tools list
 ### For bi-cubic Patches
-* Patch Continuities
+* Continuities
 * [Reorder Index](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Reorder-Index-%5BTool-&-Modifier%5D)
 * Auto Midpoints Linear
 * Straighten Rows
 
 ### For Any Order Curves
-### For Flat Patches
-### For several types
-(WIP)
+* Continuities
+* Raise or Lower Order
+* Straight Curve On Surface
+* Trim Range
+* Blend Curve
+* Bezier Chain Circle
 
+
+### For Flat Patches
+### Common
+* Project on Flat Patch
 
 ## Blender default modifiers you can use
 Any deform modifiers (which do not modify vertex indexing) works in part 1 of the stack (e.g. Displace modifier). It simply deforms the control geometry.
 
 In part 3 of the stack however, you can only use the following default modifier (except if you don't care about step export) :
+
 ### Mirror modifier
 As symmetry is important in product design, standard mirror modifier is well supported on all entities.
 However there are important things to note : 
@@ -70,6 +78,10 @@ However there are important things to note :
 * Bisect and UV settings are not supported 
 
 Apart from that, you can stack as may as you want with several axis enabled and make beautiful patterns 🤩 
+
+## Other Tools
+* Curvature Combs
+* Curvature Probes
 
 ## Smooth shading
 Applying smooth shading works like on any mesh object. (Smooth shading is actually enabled if the first point of the control grid is shaded smooth)
