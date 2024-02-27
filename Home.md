@@ -47,10 +47,23 @@ The modifier stack is decomposed in 3 parts :
 
 ## Modifiers and Tools list
 ### For bi-cubic Patches
-* Continuities
-* [Reorder Index](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Reorder-Index-%5BTool-&-Modifier%5D)
+* Angle side
 * Auto Midpoints Linear
+* Auto Snap Continuities
+* Connect to Bezier Segment
+* Connect to Flat Patch
+* Continuities
+* Gradient Maps
+* Mirror Control Points
+* Quadratic to Cubic Control grid
+* [Reorder Index](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Reorder-Index-%5BTool-&-Modifier%5D)
+* Sew and Symmetrize
 * Straighten Rows
+* Sweep
+* Sweep Linear
+* Trim 4 sides
+* Reorder Index
+
 
 ### For Any Order Curves
 * Continuities
@@ -58,10 +71,14 @@ The modifier stack is decomposed in 3 parts :
 * Straight Curve On Surface
 * Trim Range
 * Blend Curve
-* Bezier Chain Circle
-
 
 ### For Flat Patches
+* Copy Mesh Face
+* Circle
+
+### For Bezier Chains
+* Circle
+
 ### Common
 * Project on Flat Patch
 
