@@ -83,7 +83,7 @@ The modifier stack is decomposed in 3 parts :
 * Project on Flat Patch
 
 ## Blender default modifiers you can use
-Any deform modifiers (which do not modify vertex indexing) works in part 1 of the stack (e.g. Displace modifier). It simply deforms the control geometry.
+Any deform modifier (which do not modify vertex indexing) works in part 1 of the stack (e.g. Displace modifier). It simply deforms the control geometry.
 
 In part 3 of the stack however, you can only use the following default modifier (except if you don't care about step export) :
 
