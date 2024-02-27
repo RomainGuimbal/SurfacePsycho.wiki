@@ -57,7 +57,6 @@ The modifier stack is decomposed in 3 parts :
 * Mirror Control Points
 * Quadratic to Cubic Control grid
 * [Reorder Index](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Reorder-Index-%5BTool-&-Modifier%5D)
-* Sew and Symmetrize
 * Straighten Rows
 * Sweep
 * Sweep Linear
@@ -81,6 +80,7 @@ The modifier stack is decomposed in 3 parts :
 
 ### Common
 * Project on Flat Patch
+* Sew and Symmetrize
 
 ## Blender default modifiers you can use
 Any deform modifier (which do not modify vertex indexing) works in part 1 of the stack (e.g. Displace modifier). It simply deforms the control geometry.
