@@ -83,9 +83,10 @@ The modifier stack is decomposed in 3 parts :
 * Sew and Symmetrize
 
 ## Blender default modifiers you can use
-Any deform modifier (which do not modify vertex indexing) works in part 1 of the stack (e.g. Displace modifier). It simply deforms the control geometry.
+Any deform modifier (which do not modify vertex indexing) works in part 1 of the stack (e.g. _Displace modifier_). It simply deforms the control geometry. 
+You can also use an _Array modifier_ then a _Weld modifier_ on a _Bezier chain_
 
-In part 3 of the stack however, you can only use the following default modifier (except if you don't care about step export) :
+In part 3 of the stack however, you can only use the following default modifiers if you want a proper step export :
 
 ### Mirror modifier
 As symmetry is important in product design, standard mirror modifier is well supported on all entities.
