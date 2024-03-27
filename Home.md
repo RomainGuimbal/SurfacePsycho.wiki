@@ -99,7 +99,7 @@ Apart from that, you can stack as may as you want with several axis enabled and 
 
 ## Other Tools
 * Curvature Combs
-* Curvature Probes
+* [Curvature Probes](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Curvature-Probes)
 
 ## Smooth shading
 Applying smooth shading works like on any mesh object. (Smooth shading is actually enabled if the first point of the control grid is shaded smooth)
