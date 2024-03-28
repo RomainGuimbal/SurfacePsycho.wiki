@@ -65,11 +65,11 @@ The modifier stack is decomposed in 3 parts :
 
 
 ### For Any Order Curves
+* Blend Curve
 * Continuities
 * Raise or Lower Order
 * Straight Curve On Surface
 * Trim Range
-* Blend Curve
 
 ### For Flat Patches
 * Copy Mesh Face
