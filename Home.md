@@ -1,6 +1,6 @@
 # Concept
 SurfacePsycho is based on a set of GeometryNodes modifiers and tools to use on specific mesh objects.
-The geometry of those objects is then read by the addon exporter to produce .Step files you can further edit in amy CAD software.
+The geometry of those objects is then read by the addon exporter to produce .Step files.
 
 # Content
 * [Setup](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Setup)
