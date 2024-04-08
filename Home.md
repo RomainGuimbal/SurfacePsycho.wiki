@@ -105,6 +105,9 @@ Apart from that, you can stack as may as you want with several axis enabled and 
 Applying smooth shading works like on any mesh object. (Smooth shading is actually enabled if the first point of the control grid is shaded smooth)
 
 # Tips for better workflow
+
+* A very convenient habit is to duplicate and apply one copy of a modifier (`Shift+D` then `Shift+A` can be very fast). This "synchronizes" the mesh in edit mode and is much clearer in many cases.
+
 The use of GeometryNodes on meshes makes possible to benefit from many addons and vanilla blender tools : 
 * [EdgeFlow addon](https://github.com/BenjaminSauder/EdgeFlow)
 * LoopTools addon (Shipped with Blender)
