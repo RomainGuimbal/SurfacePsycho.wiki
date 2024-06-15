@@ -7,6 +7,7 @@ The geometry of those objects is then read by the addon exporter to produce `.ST
 * [Add surfaces and curves](https://github.com/RomainGuimbal/SurfacePsycho/wiki#add-surfaces-and-curves)
 * [Modify and connect entities](https://github.com/RomainGuimbal/SurfacePsycho/wiki#modify-and-connect-them)
 * [Export](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Export)
+* [Import](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Import)
 * [Tips for better workflow](https://github.com/RomainGuimbal/SurfacePsycho/wiki#tips-for-better-workflow)
 
 
