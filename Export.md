@@ -1,3 +1,4 @@
+## .STEP .IGES
 SurfacePsycho exports its geometric entities as **.STEP** or **.IGES** files (Other Blender supported export formats works but B-rep data will be lost)
 
 ## Quick export
