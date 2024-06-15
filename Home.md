@@ -59,19 +59,16 @@ The modifier stack is decomposed in 3 parts :
 * Trim 4 sides
 * Reorder Index
 
+### For Flat Patches
+* Copy Mesh Face
+* Circle
 
-### For Any Order Curves
+### For Curves
 * Blend Curve
 * Continuities
 * Raise or Lower Order
 * Straight Curve On Surface
 * Trim Range
-
-### For Flat Patches
-* Copy Mesh Face
-* Circle
-
-### For Bezier Chains
 * Circle
 
 ### Common
