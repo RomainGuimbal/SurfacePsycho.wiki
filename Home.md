@@ -19,16 +19,10 @@ SurfacePsycho primitives are present in the `shift+A` menu as well as in the ass
 <img src="https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/6c87b0b5-bf57-49e1-b056-77dc0570447a" width="400">
 
 ## Supported entities
-| Entity |   Icon & color |
-|---|---|
-| Bi-cubic Bezier Patch  | ![Bicubic Primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/a9c76de6-a101-4602-83dd-448d9dd33f84)  |
-| Any Order Patch | ![AOP primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/df4d0035-86cf-4cf3-bb7f-1f71f272c6e4) |
-| Flat Patch  | ![flat primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/a9921279-1aaf-49c6-9929-6a28a3beee5e)  |
-| Any Order Bezier Segment |  ![AOC Primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/1f957c05-d63a-4070-b137-00af5f81a2f8) |
-| Cubic Bezier Chain  | ![Chain Primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/58b8d1f0-a8c3-4b69-8afd-6a00f30aecc4)  |
-
-
-_Note : You may find a "Bi-quadratic patch" in the add menu. It is in fact a bicubic patch controlled by a 3x3 grid. It cannot export as bi-quadratic. Same limitation when adding a linear sweep or straighten modifier._
+| Entity |   Icon & color | Entity |   Icon & color |
+|---|---|---|---|
+| Bi-cubic Bezier Patch  | ![Bicubic Primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/a9c76de6-a101-4602-83dd-448d9dd33f84)  | Flat Patch  | ![flat primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/a9921279-1aaf-49c6-9929-6a28a3beee5e)  |
+| Any Order Patch | ![AOP primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/df4d0035-86cf-4cf3-bb7f-1f71f272c6e4) | Curves | ![Curve Primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/4cbfc44b-4549-4b42-be13-9b7c9bb7d6d8) |
 
 _Note : The reason Bi-cubic patches have their own separated type is a legacy of development (as the algorithms are way simpler with fixed topology which allows quick proof of concepts). It is meant to be unified in the future._
 
