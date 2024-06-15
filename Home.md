@@ -38,7 +38,7 @@ _Note : The reason Bi-cubic patches have their own separated type is a legacy of
 The modifier stack is decomposed in 3 parts :
 * 1 : Control-geometry deformers
 * 2 : The mesher : converts the control-geometry to NURBS geometry, required for export
-* 3 : Others (only mirror and combs for the moment)
+* 3 : Others (only mirror for the moment)
 
 <img src="https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/06ac9d77-25f0-427e-ba8b-578eb571fee2" width="400">
 
@@ -108,4 +108,4 @@ The use of GeometryNodes on meshes makes possible to benefit from many addons an
 * The sculpt mode and proportional editing
 * (Work in progress : Collection instancing)
 
-If you know some GeometryNodes, also do not hesitate to modify the nodes to your liking. An important part of it is labeled and modular so can be understood and reused. The logic strongly relies on the indices of control geometry.
+If you know some GeometryNodes, also do not hesitate to modify the nodes to your liking. An important part of it is labeled and modular so it can be understood and reused. The logic strongly relies on the indices of control geometry.
