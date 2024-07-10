@@ -35,6 +35,7 @@ You should find a new Asset library in your asset browser
 
 
 # Modifiers
+
 To non destructively edit SP objects : 
 * Drag and drop modifiers from the asset library onto the object to edit
 * Reorder them to your liking (top one is applied first)
@@ -55,8 +56,8 @@ The colors and names helps you identify which modifier for which object type
 * The mesher modifier should stay last (bottom), except if some mirror modifiers are added
 * Modifiers before the mesher act on the control geometry
 
-## Modifiers and Tools list
-
+## Modifiers documentation
+For info about specific modifier see [Modifiers and Tools list](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Modifers-and-Tools-list)
 
 ## Blender default modifiers you can use
 Any deform modifier (which do not modify vertex indexing) works in part 1 of the stack (e.g. _Displace modifier_). It simply deforms the control geometry. 
@@ -74,12 +75,10 @@ However there are important things to note :
 ---
 
 
-# Other Tools
+# Other functionalities
 * [Curvature Probes](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Curvature-Probes)
+* **Smooth shading** : apply it as for any mesh object (Smooth shading is enabled if the first face of the control grid is shaded smooth)
 
-# Smooth shading
-Applying smooth shading works like on any mesh object. 
-(Smooth shading is actually enabled if the first face of the control grid is shaded smooth)
 
 # Compatibility
 * SurfacePsycho models, can be open **without** the add-on ! They are perfectly standard .blend files. This is by design and is always the case
@@ -98,4 +97,4 @@ The use of GeometryNodes on meshes makes possible to benefit from many addons an
 * The sculpt mode and proportional editing
 * (Work in progress : Collection instancing)
 
-If you know some GeometryNodes, also do not hesitate to modify the nodes to your liking. An important part of it is labeled and modular so it can be understood and reused. The logic strongly relies on the indices of control geometry.
+If you know some GeometryNodes, do not hesitate to modify and reuse the node groups to your liking. The interactivity helps a lot to understand (by disabling and re enabling some groups and look at the result for example). The logic strongly relies on the indices of control geometries.
