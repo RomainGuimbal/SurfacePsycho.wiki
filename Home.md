@@ -32,7 +32,7 @@ You should find a new Asset library in your asset browser
 * New SP compatible objects can be made from scratch by adding the right modifiers to any mesh
 
 
-# Modifiers
+## Modifiers
 To non destructively edit SP objects : 
 * Drag and drop modifiers from the asset library onto the object to edit
 * Reorder them to your liking (top one is applied first)
