@@ -1,4 +1,3 @@
-# The add-on
 <img src="https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/ff49cc10-80e7-42b6-a739-915056723e0f" width="600">
 
 SurfacePsycho is made of : 
