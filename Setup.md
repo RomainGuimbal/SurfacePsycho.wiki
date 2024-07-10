@@ -5,5 +5,3 @@ Install it like any addon and click "Add assets path" to add the addon assets as
 You should find a new Asset library in your asset browser
 
 <img src="https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/d2bd4853-f1f2-4459-a729-aa50d667aa21" width="450">
-
-Please report any issue
