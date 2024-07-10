@@ -1,20 +1,21 @@
 # Content
-* [Setup](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Setup)
 * [Add surfaces and curves](https://github.com/RomainGuimbal/SurfacePsycho/wiki#add-surfaces-and-curves)
 * [Modify and connect entities](https://github.com/RomainGuimbal/SurfacePsycho/wiki#modify-and-connect-them)
 * [Export](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Export)
 * [Import](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Import)
 * [Tips for better workflow](https://github.com/RomainGuimbal/SurfacePsycho/wiki#tips-for-better-workflow)
 
-# Workflow
-* SurfacePsycho is made of : 
+# The add-on
+<img src="https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/ff49cc10-80e7-42b6-a739-915056723e0f" width="600">
+
+SurfacePsycho is made of : 
    * An asset library with **GeometryNodes modifiers** and STEP primitives (surfaces and curves)
    * A CAD file importer and exporter
    * Some buttons for efficiency
 
-![screenshot surfacePsycho bcon LA 2024](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/ff49cc10-80e7-42b6-a739-915056723e0f)
+Install it like any add-on
 
-## Asset Library
+# Asset Library
 To register it, make sure you clicked `Add assets path` in the add-on preferences
 
 <img src="https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/0a982227-9129-4100-bc03-849f52b707a5" width="400">
@@ -24,7 +25,7 @@ You should find a new Asset library in your asset browser
 <img src="https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/fd346539-6ec8-403c-8f0a-2c7d1f72c0d8" width="400">
 
 
-## SP objects
+# SP objects
 * STEP primitives are just mesh objects with a mesher modifier (and some often used modifiers)
 * The mesh serves as control geometry
 * The mesher modifier provides the attributes required for the exporter to read and for interaction between objects
@@ -32,7 +33,7 @@ You should find a new Asset library in your asset browser
 * New SP compatible objects can be made from scratch by adding the right modifiers to any mesh
 
 
-## Modifiers
+# Modifiers
 To non destructively edit SP objects : 
 * Drag and drop modifiers from the asset library onto the object to edit
 * Reorder them to your liking (top one is applied first)
