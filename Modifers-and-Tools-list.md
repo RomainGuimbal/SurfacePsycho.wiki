@@ -1,0 +1,32 @@
+### For bi-cubic Patches
+* Angle side
+* Auto Midpoints Linear
+* Auto Snap Continuities
+* Connect to Bezier Segment
+* Connect to Flat Patch
+* Continuities
+* Gradient Maps
+* Mirror Control Points
+* Quadratic to Cubic Control grid
+* [Reorder Index](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Reorder-Index-%5BTool-&-Modifier%5D)
+* Straighten Rows
+* Sweep
+* Sweep Linear
+* Trim 4 sides
+* Reorder Index
+
+### For Flat Patches
+* Copy Mesh Face
+* Circle
+
+### For Curves
+* Blend Curve
+* Continuities
+* Raise or Lower Order
+* Straight Curve On Surface
+* Trim Range
+* Circle
+
+### Common
+* Project on Flat Patch
+* Sew and Symmetrize
