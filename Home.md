@@ -5,6 +5,7 @@
 * [Import](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Import)
 * [Tips for better workflow](https://github.com/RomainGuimbal/SurfacePsycho/wiki#tips-for-better-workflow)
 
+---
 # The add-on
 <img src="https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/ff49cc10-80e7-42b6-a739-915056723e0f" width="600">
 
@@ -55,38 +56,7 @@ The colors and names helps you identify which modifier for which object type
 * Modifiers before the mesher act on the control geometry
 
 ## Modifiers and Tools list
-### For bi-cubic Patches
-* Angle side
-* Auto Midpoints Linear
-* Auto Snap Continuities
-* Connect to Bezier Segment
-* Connect to Flat Patch
-* Continuities
-* Gradient Maps
-* Mirror Control Points
-* Quadratic to Cubic Control grid
-* [Reorder Index](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Reorder-Index-%5BTool-&-Modifier%5D)
-* Straighten Rows
-* Sweep
-* Sweep Linear
-* Trim 4 sides
-* Reorder Index
 
-### For Flat Patches
-* Copy Mesh Face
-* Circle
-
-### For Curves
-* Blend Curve
-* Continuities
-* Raise or Lower Order
-* Straight Curve On Surface
-* Trim Range
-* Circle
-
-### Common
-* Project on Flat Patch
-* Sew and Symmetrize
 
 ## Blender default modifiers you can use
 Any deform modifier (which do not modify vertex indexing) works in part 1 of the stack (e.g. _Displace modifier_). It simply deforms the control geometry. 
@@ -101,13 +71,17 @@ However there are important things to note :
 * Merge option can cause issues at export 
 * Bisect and UV settings are not supported
 
-## Other Tools
+---
+
+
+# Other Tools
 * [Curvature Probes](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Curvature-Probes)
 
-## Smooth shading
-Applying smooth shading works like on any mesh object. (Smooth shading is actually enabled if the first face of the control grid is shaded smooth)
+# Smooth shading
+Applying smooth shading works like on any mesh object. 
+(Smooth shading is actually enabled if the first face of the control grid is shaded smooth)
 
-## Compatibility
+# Compatibility
 * SurfacePsycho models, can be open **without** the add-on ! They are perfectly standard .blend files. This is by design and is always the case
 * Files made with older SP version might not export properly. For the moment, manual replacement with more recent version of modifiers is required
 
