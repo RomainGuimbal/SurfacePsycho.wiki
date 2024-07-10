@@ -1,11 +1,3 @@
-# Content
-* [Add surfaces and curves](https://github.com/RomainGuimbal/SurfacePsycho/wiki#add-surfaces-and-curves)
-* [Modify and connect entities](https://github.com/RomainGuimbal/SurfacePsycho/wiki#modify-and-connect-them)
-* [Export](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Export)
-* [Import](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Import)
-* [Tips for better workflow](https://github.com/RomainGuimbal/SurfacePsycho/wiki#tips-for-better-workflow)
-
----
 # The add-on
 <img src="https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/ff49cc10-80e7-42b6-a739-915056723e0f" width="600">
 
@@ -71,6 +63,11 @@ However there are important things to note :
 * the mirror modifier(s) needs to be placed last
 * Merge option can cause issues at export 
 * Bisect and UV settings are not supported
+
+
+# [Export](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Export)
+
+# [Import](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Import)
 
 ---
 
