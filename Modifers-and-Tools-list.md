@@ -4,7 +4,7 @@
 * Auto Snap Continuities
 * Connect to Bezier Segment
 * Connect to Flat Patch
-* Continuities
+* [Continuities](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Continuities-Modifier)
 * Gradient Maps
 * Mirror Control Points
 * Quadratic to Cubic Control grid
