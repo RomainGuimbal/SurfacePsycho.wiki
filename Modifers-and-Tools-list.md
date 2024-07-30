@@ -1,4 +1,4 @@
-### For bi-cubic Patches
+### For Bezier Patches
 * Angle side
 * Auto Midpoints Linear
 * Auto Snap Continuities
