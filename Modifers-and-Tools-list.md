@@ -1,6 +1,6 @@
 ### For Bezier Patches
 * Angle side
-* Auto Midpoints Linear
+* Auto Midpoints
 * Auto Snap Continuities
 * Connect to Bezier Segment
 * [Continuities](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Continuities-%5BModifier%5D)
