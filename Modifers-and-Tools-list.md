@@ -7,7 +7,6 @@
 * Continuities with Flat Patch
 * Gradient Maps
 * Mirror Control Points
-* Quadratic to Cubic Control grid
 * [Reorder Index](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Reorder-Index-%5BTool-&-Modifier%5D)
 * Straighten Rows
 * Sweep
