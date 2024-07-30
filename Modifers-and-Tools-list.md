@@ -13,7 +13,6 @@
 * Sweep
 * Sweep Linear
 * Trim 4 sides
-* Reorder Index
 
 ### For Flat Patches
 * Copy Mesh Face
