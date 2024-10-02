@@ -3,7 +3,7 @@
 ## Trim Contour
 ### Scaling Method
 Method to interpret the trim contour coordinates.
-* Fit Contour : Adjust depending on contour drawn. 
+* Fit Contour : Adjusts depending on drawn contour. 
 * UV : [0,1]x[0,1] Range
 
 ## Exact Normals
