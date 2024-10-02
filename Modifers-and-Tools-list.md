@@ -2,6 +2,7 @@
 * Angle side
 * Auto Midpoints
 * Auto Snap Continuities
+* [Bezier Patch Meshing](https://github.com/RomainGuimbal/SurfacePsycho/wiki/)
 * Connect to Bezier Segment
 * [Continuities](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Continuities-%5BModifier%5D)
 * Continuities with Flat Patch
@@ -12,6 +13,7 @@
 * Sweep
 * Sweep Linear
 * Trim 4 sides
+
 
 ### For Flat Patches
 * Copy Mesh Face
