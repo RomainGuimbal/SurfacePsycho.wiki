@@ -39,8 +39,6 @@ Modifiers are made for specific SP objects types. The current types are :
 | NURBS Patch  | ![Bicubic Primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/a9c76de6-a101-4602-83dd-448d9dd33f84)  | Flat Patch  | ![flat primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/a9921279-1aaf-49c6-9929-6a28a3beee5e)  |
 | Bezier Patch | ![AOP primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/df4d0035-86cf-4cf3-bb7f-1f71f272c6e4) | Curves | ![Curve Primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/4cbfc44b-4549-4b42-be13-9b7c9bb7d6d8) |
 
-_Note : Bi-cubic patches is a legacy from development (fixed topology was simpler to deal with for proof of concept)_
-
 The colors and names helps you identify which modifier for which object type
 
 ## Modifiers order
@@ -93,4 +91,4 @@ The use of GeometryNodes on meshes makes possible to benefit from many addons an
 * The sculpt mode and proportional editing
 * (Work in progress : Collection instancing)
 
-If you know some GeometryNodes, do not hesitate to modify and reuse the node groups to your liking. The interactivity helps a lot to understand (by disabling and re enabling some groups and look at the result for example). The logic strongly relies on the indices of control geometries.
+If you know some GeometryNodes, do not hesitate to modify and reuse the node groups to your liking. The GeometryNodes makes it relatively easy to understand some of the logic (by disabling and re enabling some groups and look at the result for example). The logic strongly relies on the indices of control geometries.
