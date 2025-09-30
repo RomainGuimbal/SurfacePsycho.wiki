@@ -1,5 +1,5 @@
 # Your data is safe
-* SurfacePsycho models, can be open **without** the add-on ! They are perfectly standard .blend files. This is by design and will always be the case
+Files using SurfacePsycho objects open **without** the add-on ! They are perfectly standard .blend files. No lost of data or anything. This is by design and stay the case.
 
 # Modifiers updates
 SP objects made with older SP versions might not export properly or connect to more recent patches. To update them use `Replace Node Group`
