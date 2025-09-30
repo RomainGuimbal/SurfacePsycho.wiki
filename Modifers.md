@@ -1,3 +1,9 @@
+# Usage
+To non destructively edit SP objects : 
+* Drag and drop modifiers from the asset library onto the object to edit
+* Reorder them to your liking (top one is applied first)
+* Set their parameters
+
 # Modifiers order
 * The mesher modifier should stay last (bottom) except for the following modifiers which must be after: 
    - Mirror
