@@ -1,4 +1,5 @@
-Welcome to SurfacePsycho documentation ! Please be aware that it may be outdated and that a large part of the add-on is not yet documented.
+Welcome to SurfacePsycho documentation ! 
+> Please be aware that it may be outdated and that a large part of the add-on is not yet documented.
 
 <img src="https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/ff49cc10-80e7-42b6-a739-915056723e0f" width="600">
 
