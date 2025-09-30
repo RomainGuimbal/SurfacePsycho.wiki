@@ -9,7 +9,7 @@ SurfacePsycho is made of :
    * Some buttons for efficiency (`N panel > Item > SurfacePsycho`)
 
 ## [Install](https://extensions.blender.org/add-ons/surfacepsycho/)
-The add-on is on the official extension platform. Install it from here [here](https://extensions.blender.org/add-ons/surfacepsycho/) or directly from Blender preferences.
+The add-on is on the official extension platform. Install it from [here](https://extensions.blender.org/add-ons/surfacepsycho/) or directly from Blender preferences.
 
 ## [Asset Library](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Asset-Library)
 Setup and find the SurfacePsycho library [here](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Asset-Library)
