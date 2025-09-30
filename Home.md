@@ -30,7 +30,7 @@ You should find a new Asset library in your asset browser
 | NURBS Patch  | ![Bicubic Primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/a9c76de6-a101-4602-83dd-448d9dd33f84)  | Flat Patch  | ![flat primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/a9921279-1aaf-49c6-9929-6a28a3beee5e)  |
 | Bezier Patch | ![AOP primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/df4d0035-86cf-4cf3-bb7f-1f71f272c6e4) | Curves | ![Curve Primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/4cbfc44b-4549-4b42-be13-9b7c9bb7d6d8) |
 
-# [Modifiers](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Modifers-and-Tools-list)
+# [Modifiers](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Modifers)
 
 # [Export](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Export)
 
