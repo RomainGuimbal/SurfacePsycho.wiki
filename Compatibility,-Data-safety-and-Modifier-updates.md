@@ -12,7 +12,7 @@ It replaces globaly on the file any node you specify with its name.
 >
 > I have an old patches with modifier node group "mod", I want to convert it to the new versions.
 > - Add a new patch with shift+A
-> - Copy its node-group name (⚠️ can be different to the modifier name)
+> - Copy its node-group name (⚠️ can be different from the modifier name)
 > - let's say it is called "mod.001"
 > - copy the name
 > - Click `Replace Node Group`
