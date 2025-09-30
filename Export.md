@@ -7,4 +7,4 @@ Button in `N panel > Item > SurfacePsycho > Quick export`
 
 ### File location :
 * Same folder as your blend file
-* If the blend file never been saved : temp folder (default path for renders)
+* If the blend file never been saved : Temporary File Path (Set in user preferences)
