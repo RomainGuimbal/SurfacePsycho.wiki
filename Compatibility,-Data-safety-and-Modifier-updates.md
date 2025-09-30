@@ -6,7 +6,7 @@ SP objects made with older SP versions might not export properly or connect to m
 
 <img src="https://github.com/user-attachments/assets/355c96b0-7f07-4186-b21a-75af1fb085b9" width= 400>
 
-It replaces globaly on the file any node you specify with its name.
+It replaces globaly any node you specify by its name.
 
 > ### Example 
 >
