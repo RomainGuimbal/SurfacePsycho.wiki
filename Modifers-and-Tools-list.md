@@ -4,7 +4,7 @@
 * Auto Snap Continuities
 * [Bezier Patch Meshing](https://github.com/RomainGuimbal/SurfacePsycho/wiki/)
 * Connect to Bezier Segment
-* [Continuities](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Continuities-%5BModifier%5D)
+* [Connect Bezier Patch](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Continuities-%5BModifier%5D)
 * Continuities with Flat Patch
 * Gradient Maps
 * Mirror Control Points
