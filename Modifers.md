@@ -21,7 +21,7 @@ However there are important things to note :
 * Bisect and UV settings are not supported
 
 
-# List
+# SP Modifiers
 ### For Bezier Patches
 * Angle side
 * Auto Midpoints
