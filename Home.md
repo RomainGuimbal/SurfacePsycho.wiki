@@ -5,10 +5,10 @@ SurfacePsycho is made of :
    * A CAD file importer and exporter
    * Some buttons for efficiency
 
-Install it like any add-on
+Install it from extension platform
 
 # Asset Library
-To register it, make sure you clicked `Add assets path` in the add-on preferences
+To register the library, make sure you clicked `Add assets path` in the add-on preferences
 
 <img src="https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/0a982227-9129-4100-bc03-849f52b707a5" width="400">
 
@@ -24,41 +24,17 @@ You should find a new Asset library in your asset browser
 * Add them with `shift+A` (or drag and drop them from the library)
 * New SP compatible objects can be made from scratch by adding the right modifiers to any mesh
 
-
-# Modifiers
-
-To non destructively edit SP objects : 
-* Drag and drop modifiers from the asset library onto the object to edit
-* Reorder them to your liking (top one is applied first)
-* Change their parameters if needed
-
 ### Types
-Modifiers are made for specific SP objects types. The current types are :
 | Entity |   Icon & color | Entity |   Icon & color |
 |---|---|---|---|
 | NURBS Patch  | ![Bicubic Primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/a9c76de6-a101-4602-83dd-448d9dd33f84)  | Flat Patch  | ![flat primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/a9921279-1aaf-49c6-9929-6a28a3beee5e)  |
 | Bezier Patch | ![AOP primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/df4d0035-86cf-4cf3-bb7f-1f71f272c6e4) | Curves | ![Curve Primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/4cbfc44b-4549-4b42-be13-9b7c9bb7d6d8) |
 
-## Modifiers order
-* The mesher modifier should stay last (bottom), except if some mirror modifiers are added
-* Modifiers before the mesher act on the control geometry
-
-## Modifiers documentation
-For info about specific modifier see [Modifiers and Tools list](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Modifers-and-Tools-list)
-
-## Blender default modifiers you can use
-Any deform modifier (which do not modify vertex indexing) works in part 1 of the stack (e.g. _Displace modifier_). It simply deforms the control geometry. 
-You can also use an _Array modifier_ then a _Weld modifier_ on a _Bezier chain_
-
-In part 3 of the stack however, you can only use the following default modifiers if you want a proper step export :
-
-### Mirror modifier
-As symmetry is important in product design, standard mirror modifier is supported on all entities.
-However there are important things to note : 
-* the mirror modifier(s) needs to be placed last
-* Merge option can cause issues at export 
-* Bisect and UV settings are not supported
-
+# [Modifiers](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Modifers-and-Tools-list)
+To non destructively edit SP objects : 
+* Drag and drop modifiers from the asset library onto the object to edit
+* Reorder them to your liking (top one is applied first)
+* Change their parameters if needed
 
 # [Export](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Export)
 
