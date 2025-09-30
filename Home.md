@@ -5,7 +5,7 @@ Welcome to SurfacePsycho documentation ! Please be aware that it may be outdated
 SurfacePsycho is made of : 
    * An asset library with **GeometryNodes modifiers** and STEP shapes
    * A CAD file importer and exporter
-   * Some buttons for efficiency (`N panel > Item Category`)
+   * Some buttons for efficiency (`N panel > Item > SurfacePsycho`)
 
 ## [Install](https://extensions.blender.org/add-ons/surfacepsycho/)
 The add-on is on the official extension platform. Install it from here [here](https://extensions.blender.org/add-ons/surfacepsycho/) or directly from Blender preferences.
