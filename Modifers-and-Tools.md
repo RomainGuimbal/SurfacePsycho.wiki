@@ -40,9 +40,7 @@ However there are important things to note :
 * Mirror Control Points
 * [Reorder Index](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Reorder-Index-%5BTool-&-Modifier%5D)
 * Straighten Rows
-* Sweep
-* Sweep Linear
-* Trim 4 sides
+* Crop Bezier Patch
 
 
 ### For Flat Patches
