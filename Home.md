@@ -31,20 +31,14 @@ You should find a new Asset library in your asset browser
 | Bezier Patch | ![AOP primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/df4d0035-86cf-4cf3-bb7f-1f71f272c6e4) | Curves | ![Curve Primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/4cbfc44b-4549-4b42-be13-9b7c9bb7d6d8) |
 
 # [Modifiers](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Modifers-and-Tools-list)
-To non destructively edit SP objects : 
-* Drag and drop modifiers from the asset library onto the object to edit
-* Reorder them to your liking (top one is applied first)
-* Change their parameters if needed
 
 # [Export](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Export)
 
 # [Import](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Import)
 
----
-
-
 # Other functionalities
 * [Curvature Probes](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Curvature-Probes)
 * **Smooth shading** : apply it as for any mesh object (Smooth shading is enabled if the first face of the control grid is shaded smooth)
 
+# [Tips for better workflow](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Tips-for-better-workflow)
 
