@@ -39,8 +39,6 @@ Modifiers are made for specific SP objects types. The current types are :
 | NURBS Patch  | ![Bicubic Primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/a9c76de6-a101-4602-83dd-448d9dd33f84)  | Flat Patch  | ![flat primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/a9921279-1aaf-49c6-9929-6a28a3beee5e)  |
 | Bezier Patch | ![AOP primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/df4d0035-86cf-4cf3-bb7f-1f71f272c6e4) | Curves | ![Curve Primitive](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/4cbfc44b-4549-4b42-be13-9b7c9bb7d6d8) |
 
-The colors and names helps you identify which modifier for which object type
-
 ## Modifiers order
 * The mesher modifier should stay last (bottom), except if some mirror modifiers are added
 * Modifiers before the mesher act on the control geometry
