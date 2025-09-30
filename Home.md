@@ -1,11 +1,14 @@
 <img src="https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/ff49cc10-80e7-42b6-a739-915056723e0f" width="600">
 
+
 SurfacePsycho is made of : 
    * An asset library with **GeometryNodes modifiers** and STEP primitives (surfaces and curves)
    * A CAD file importer and exporter
    * Some buttons for efficiency
 
-Install it from extension platform
+
+# Install
+Install it from extension platform [here](https://extensions.blender.org/add-ons/surfacepsycho/)
 
 # Asset Library
 To register the library, make sure you clicked `Add assets path` in the add-on preferences
@@ -16,8 +19,7 @@ You should find a new Asset library in your asset browser
 
 <img src="https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/fd346539-6ec8-403c-8f0a-2c7d1f72c0d8" width="400">
 
-
-# [SP objects](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP-Objects)
+# [SP Objects](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP-Objects)
 
 # [Modifiers](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Modifers)
 
