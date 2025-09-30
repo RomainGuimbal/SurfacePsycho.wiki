@@ -74,6 +74,3 @@ However there are important things to note :
 * **Smooth shading** : apply it as for any mesh object (Smooth shading is enabled if the first face of the control grid is shaded smooth)
 
 
-# Compatibility
-* SurfacePsycho models, can be open **without** the add-on ! They are perfectly standard .blend files. This is by design and is always the case
-* Files made with older SP version might not export properly. For the moment, manual replacement with more recent version of modifiers is required
