@@ -15,10 +15,8 @@ The add-on is on the official extension platform. Install it from here [here](ht
 Setup and find the SurfacePsycho library [here](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Asset-Library)
 
 ## [SP Objects](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP-Objects)
-Understand what are SP Objects [here](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP-Objects)
 
 ## [Modifiers and Tools](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Modifers-and-Tools)
-Edit objects by assigning modifiers and applying tools explained [here](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Modifers-and-Tools)
 
 ## [Export](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Export)
 
