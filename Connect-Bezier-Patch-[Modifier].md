@@ -7,3 +7,6 @@ Can be another bezier patch, a curve or a flat patch. NURBS support is in progre
 
 ### Continuity level
 Currently high continuity is only available on connection with natural patch boundaries.
+
+### Tension
+Tension has no effect under G0 continuity.
