@@ -1,6 +1,6 @@
 ## .STEP .IGES
 SurfacePsycho exports its geometric entities as **.STEP** or **.IGES** files 
-| Note : All the other native exporters are supported but will be convert your model to polygons, STEP data will be lost
+> Note : All the other native exporters are supported but will be convert your model to polygons, STEP data will be lost
 
 ## Quick export
 Button in `N panel > Item > SurfacePsycho > Quick export`
