@@ -1,4 +1,4 @@
-## Modifiers order
+# Modifiers order
 * The mesher modifier should stay last (bottom) except for the following modifiers which must be after: 
    - Mirror
    - Curvature Analysis
@@ -9,7 +9,7 @@
 
 For info about specific modifier see 
 
-## Blender default modifiers you can use
+# Blender default modifiers you can use
 Any deform modifier (which do not modify vertex indexing) works in part 1 of the stack (e.g. _Displace modifier_). It simply deforms the control geometry. 
 You can also use an _Array modifier_ then a _Weld modifier_ on a _Bezier chain_
 
