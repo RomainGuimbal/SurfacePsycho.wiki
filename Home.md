@@ -9,7 +9,7 @@ SurfacePsycho is made of :
    * A CAD file importer and exporter
    * Some buttons for efficiency (`N panel > Item > SurfacePsycho`)
 
-## [Install](https://github.com/RomainGuimbal/SurfacePsycho/wiki/1.-Install)
+## [Install and Setup](https://github.com/RomainGuimbal/SurfacePsycho/wiki/1.-Install-and-Setup)
 
 ## [SP Objects](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP-Objects)
 
