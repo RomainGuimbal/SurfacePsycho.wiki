@@ -19,7 +19,6 @@ SurfacePsycho is made of :
 
 ## Other Features
 * [Curvature Probes](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Curvature-Probes)
-* **Smooth shading** : apply it as for any mesh object (Smooth shading is enabled if the first face of the control grid is shaded smooth)
 
 ## [Tips for better workflow](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Tips-for-better-workflow)
 
