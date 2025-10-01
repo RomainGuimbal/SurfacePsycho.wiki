@@ -32,6 +32,7 @@ However there are important things to note :
 * [Bezier Patch Meshing](https://github.com/RomainGuimbal/SurfacePsycho/wiki/)
 * [Connect Bezier Patch](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Continuities-%5BModifier%5D)
 * [Reorder Index](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Reorder-Index-%5BTool-&-Modifier%5D)
+
 ...
 
 ### For Flat Patches
@@ -42,4 +43,5 @@ However there are important things to note :
 
 ### Common
 * Project on Flat Patch
+
 ...
