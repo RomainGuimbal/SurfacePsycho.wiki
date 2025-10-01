@@ -13,3 +13,6 @@ It generates an attribute "SP_Normals" you can reuse directly in your materials 
 
 <img src="https://github.com/user-attachments/assets/b5b823ed-92e7-4d44-9f57-645bceb274c3" height="100">
 
+## Smooth shading
+Apply it the standard blender way. 
+> Smooth shading is enabled if the first face of the control grid is shaded smooth
