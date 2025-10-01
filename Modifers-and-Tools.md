@@ -29,7 +29,6 @@ However there are important things to note :
 
 # Individual Modifiers documentation
 ### For Bezier Patches
-* [Bezier Patch Meshing](https://github.com/RomainGuimbal/SurfacePsycho/wiki/)
 * [Connect Bezier Patch](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Connect-Bezier-Patch-[Modifier])
 * [Reorder Index](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Reorder-Index-%5BTool-&-Modifier%5D)
 
