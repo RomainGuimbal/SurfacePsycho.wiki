@@ -1,7 +1,8 @@
 <img src="https://github.com/user-attachments/assets/1ca28ad8-48de-4195-b281-4c441e9a7180" width="600">
 
 Welcome to SurfacePsycho documentation ! 
-> Please be aware that it may be outdated and that a large part of the add-on is not yet documented.
+> This documentation is very incomplete. 
+> You have knowledge on the add-on which is not written here ? Please suggest changes here directly or contact me.
 
 SurfacePsycho is made of : 
    * An asset library with **GeometryNodes modifiers** and STEP shapes
