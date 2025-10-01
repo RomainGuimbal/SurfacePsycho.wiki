@@ -15,10 +15,7 @@ SurfacePsycho is made of :
 
 ## [Modifiers and Tools](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Modifers-and-Tools)
 
-## [Export](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Export)
-
-
-## [Import](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Import)
+## [Import and Export](https://github.com/RomainGuimbal/SurfacePsycho/wiki/4.-Import-and-Export)
 
 ## Other functionalities
 * [Curvature Probes](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Curvature-Probes)
