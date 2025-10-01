@@ -17,4 +17,4 @@ Add SP objects with `shift+A` or from the asset library
 
 # Curves
 They are made of a single "_wire_", a loop (open or closed) of several _segments_
-Segments are also what the sides of pathes
+Segments are also what makes the sides of patches
