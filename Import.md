@@ -1,1 +1,0 @@
-**.STEP/.IGES** Importer is at a very early stage. It imports only none-weighted Bézier curves and surfaces. Most NURBS features are unsupported.
