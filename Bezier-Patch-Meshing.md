@@ -1,5 +1,3 @@
-# Bezier Patch Meshing
-
 ## Trim Contour
 ### Scaling Method
 Method to interpret the trim contour coordinates.
