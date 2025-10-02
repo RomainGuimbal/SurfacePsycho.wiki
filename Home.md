@@ -13,7 +13,7 @@ SurfacePsycho is made of :
 
 ## [SP Objects](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP-Objects)
 
-## [Modifiers and Tools](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Modifers-and-Tools)
+## [Modifiers and Tools](https://github.com/RomainGuimbal/SurfacePsycho/wiki/3.-Modifers-and-Tools)
 
 ## [Import and Export](https://github.com/RomainGuimbal/SurfacePsycho/wiki/4.-Import-and-Export)
 
