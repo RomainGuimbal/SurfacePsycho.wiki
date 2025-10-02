@@ -22,3 +22,5 @@ SurfacePsycho is made of :
 
 ## [Tips for better workflow](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Tips-for-better-workflow)
 
+## Video Demos and Tutorials
+https://www.youtube.com/playlist?list=PLsTbL26zgwpI6m0qrpZZFmrgf3PaFzuiq
