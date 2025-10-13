@@ -2,7 +2,10 @@
 
 Welcome to SurfacePsycho documentation ! 
 > This documentation is very incomplete. 
+
 > You have knowledge on the add-on which is not written here ? Please suggest changes here directly or contact me.
+
+> More info about the project [HERE](https://romainguimbal.github.io/sp-donation/sp-donation.html)
 
 SurfacePsycho is made of : 
    * An asset library with **GeometryNodes modifiers** and STEP shapes
