@@ -20,7 +20,8 @@ SurfacePsycho is made of :
 
 ## [Import and Export](https://github.com/RomainGuimbal/SurfacePsycho/wiki/4.-Import-and-Export)
 
-## Other Features
+## Macros, Operators and Other Features
+* [Explode Compound](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Explode-Compound)
 * [Curvature Probe](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Curvature-Probe)
 
 ## [Tips for better workflow](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Tips-for-better-workflow)
