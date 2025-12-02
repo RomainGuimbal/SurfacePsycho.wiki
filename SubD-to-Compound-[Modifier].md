@@ -7,6 +7,7 @@
 - Add the modifier to the Compound object 
 - Make sure it is above the _Compound Meshing_ modifier
 - Any mesh you create inside the compound object is now subdivided smoothly and converted to Bezier patches
+- ~~Serve warm, with a glass of white wine~~
 
 > If you want to edit individual patches, use [explode compound]()
 
