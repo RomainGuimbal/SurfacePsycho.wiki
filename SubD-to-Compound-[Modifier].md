@@ -18,4 +18,4 @@
 
 > Ignores N-gons and triangles
 
-> Not yet accurate and continuous
+> Not yet accurate and precisely continuous
