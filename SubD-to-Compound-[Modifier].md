@@ -17,3 +17,5 @@
 > Supports creases
 
 > Ignores N-gons and triangles
+
+> Not yet accurate and continuous
