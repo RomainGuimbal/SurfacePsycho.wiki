@@ -1,1 +1,1 @@
-Takes instances of individual shapes control geometries as input. Each instance must have a type assigned with [SP - Set Patch Instance Type](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Set-Patch-Instance-Type-[Node-Group])
+Takes instances of individual shapes control geometries as input. Each instance must have a type assigned with [Set Patch Instance Type](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Set-Patch-Instance-Type-[Node-Group]) node group.
