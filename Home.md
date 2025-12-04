@@ -23,6 +23,7 @@ SurfacePsycho is made of :
 ## Macros, Operators and Other Features
 * [Explode Compound](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Explode-Compound)
 * [Curvature Probe](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Curvature-Probe)
+* [Exact Normals](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Exact-Normals)
 
 ## [Tips for better workflow](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Tips-for-better-workflow)
 
