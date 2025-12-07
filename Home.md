@@ -21,6 +21,7 @@ SurfacePsycho is made of :
 ## [Import and Export](https://github.com/RomainGuimbal/SurfacePsycho/wiki/4.-Import-and-Export)
 
 ## Macros, Operators and Other Features
+* [Trimming Surfaces](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Trimming-Surfaces)
 * [Explode Compound](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Explode-Compound)
 * [Curvature Probe](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Curvature-Probe)
 * [Exact Normals](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Exact-Normals)
