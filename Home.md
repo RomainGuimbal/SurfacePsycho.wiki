@@ -1,9 +1,9 @@
 <img src="https://github.com/user-attachments/assets/1ca28ad8-48de-4195-b281-4c441e9a7180" width="600">
 
 Welcome to SurfacePsycho documentation ! 
-> This documentation is very incomplete. 
 
-> You have knowledge on the add-on which is not written here ? Please suggest changes here directly or contact me.
+> ## Write it yourself !
+> This documentation is very incomplete. If you have any knowledge of the add-on which is not written here, please edit it.
 
 > More info about the project [HERE](https://romainguimbal.github.io/sp-donation/sp-donation.html)
 
