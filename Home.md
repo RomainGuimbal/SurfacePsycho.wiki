@@ -25,6 +25,7 @@ SurfacePsycho is made of :
 * [Explode Compound](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Explode-Compound)
 * [Curvature Probe](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Curvature-Probe)
 * [Exact Normals](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Exact-Normals)
+* [Instancing](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Instancing)
 
 ## [Tips for better workflow](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Tips-for-better-workflow)
 
