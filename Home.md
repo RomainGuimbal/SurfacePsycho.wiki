@@ -1,5 +1,5 @@
 ![Logo](https://github.com/user-attachments/assets/e92c81d4-ac95-4550-91e7-323b978ba21f)
-## *Welcome to SurfacePsycho documentation !*
+## *Welcome to Documentation !*
 
 > [!NOTE]
 > This documentation is very incomplete. If you have any knowledge with the add-on, please join the [Discord↗️](https://discord.gg/zUmFejwV8G) to help on the writing.
