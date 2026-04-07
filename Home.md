@@ -12,22 +12,16 @@ SurfacePsycho is made of :
    * A CAD file importer and exporter
    * Some buttons for efficiency (`N panel > Item > SurfacePsycho`)
 
-## [Install and Setup](https://github.com/RomainGuimbal/SurfacePsycho/wiki/1.-Install-and-Setup)
+## [1. Install and Setup](https://github.com/RomainGuimbal/SurfacePsycho/wiki/1.-Install-and-Setup)
 
-## [SP Objects](https://github.com/RomainGuimbal/SurfacePsycho/wiki/2.-SP-Objects)
+## [2. SP Objects](https://github.com/RomainGuimbal/SurfacePsycho/wiki/2.-SP-Objects)
 
-## [Modifiers and Tools](https://github.com/RomainGuimbal/SurfacePsycho/wiki/3.-Modifers-and-Tools)
+## [3. Modifiers and Tools](https://github.com/RomainGuimbal/SurfacePsycho/wiki/3.-Modifers-and-Tools)
 
-## [Import and Export](https://github.com/RomainGuimbal/SurfacePsycho/wiki/4.-Import-and-Export)
+## [4. Import and Export](https://github.com/RomainGuimbal/SurfacePsycho/wiki/4.-Import-and-Export)
 
-## Macros, Operators and Other Features
-* [Trimming Surfaces](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Trimming-Surfaces)
-* [Explode Compound](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Explode-Compound)
-* [Curvature Probe](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Curvature-Probe)
-* [Exact Normals](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Exact-Normals)
-* [Instancing](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Instancing)
+## [5. Macros, Operators and Other Features](https://github.com/RomainGuimbal/SurfacePsycho/wiki/5.-Macros,-Operators-and-Other-Features)
 
 ## [Tips for better workflow](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Tips-for-better-workflow)
 
-## Video Demos and Tutorials
-https://www.youtube.com/playlist?list=PLsTbL26zgwpI6m0qrpZZFmrgf3PaFzuiq
+## [Video Demos and Tutorials ↗️](https://www.youtube.com/playlist?list=PLsTbL26zgwpI6m0qrpZZFmrgf3PaFzuiq)
