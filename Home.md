@@ -22,6 +22,6 @@ SurfacePsycho is made of :
 
 ## [5. Macros, Operators and Other Features](https://github.com/RomainGuimbal/SurfacePsycho/wiki/5.-Macros,-Operators-and-Other-Features)
 
-## [6. Tips for better workflow](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Tips-for-better-workflow)
+## [6. Tips for better workflow](https://github.com/RomainGuimbal/SurfacePsycho/wiki/6.-Tips-for-better-workflow)
 
 ## [7. Video Demos and Tutorials ↗️](https://www.youtube.com/playlist?list=PLsTbL26zgwpI6m0qrpZZFmrgf3PaFzuiq)
