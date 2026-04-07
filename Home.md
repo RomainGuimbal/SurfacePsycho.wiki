@@ -1,11 +1,8 @@
-<img src="https://github.com/user-attachments/assets/1ca28ad8-48de-4195-b281-4c441e9a7180" width="600">
+![Logo](https://github.com/user-attachments/assets/e92c81d4-ac95-4550-91e7-323b978ba21f)
+## *Welcome to SurfacePsycho documentation !*
 
-Welcome to SurfacePsycho documentation ! 
-
-> ## Write it yourself !
-> This documentation is very incomplete. If you have any knowledge of the add-on which is not written here, please edit it.
-
-> More info about the project [HERE](https://romainguimbal.github.io/sp-donation/sp-donation.html)
+> [!NOTE]
+> This documentation is very incomplete. If you have any knowledge with the add-on, please join the [Discord↗️](https://discord.gg/zUmFejwV8G) to help on the writing.
 
 SurfacePsycho is made of : 
    * An asset library with **GeometryNodes modifiers** and STEP shapes
