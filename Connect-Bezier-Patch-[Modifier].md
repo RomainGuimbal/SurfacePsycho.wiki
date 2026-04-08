@@ -10,3 +10,6 @@ Currently high continuity is only available on connection with natural patch bou
 
 ### Tension
 Tension has no effect under G0 continuity.
+
+https://github.com/user-attachments/assets/cdd76b95-3ddc-4260-ba1d-b9c22006b305
+
