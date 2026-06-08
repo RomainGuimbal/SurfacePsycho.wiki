@@ -12,3 +12,7 @@ By default SP doesn't calculate accurate normals on NURBS and Bezier patches bec
 |Default|Exact|Exact + High Quality|
 |-|-|-|
 |<img width="100%" height="auto" alt="normals default" src="https://github.com/user-attachments/assets/97f30f9a-bf19-483f-9c78-251a7a782a1c" />|<img width="100%" height="auto" alt="normals exact" src="https://github.com/user-attachments/assets/37176a2f-61bc-4e2f-af62-125c7f26a0f8" />|<img width="100%" height="auto" alt="normals exact + high quality" src="https://github.com/user-attachments/assets/002deff9-5aff-4a83-9eb9-a72fcb622fee" />|
+
+<!-- wiki-nav -->
+[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Editing-Wires) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Explode-Compound)
+<!-- wiki-nav -->

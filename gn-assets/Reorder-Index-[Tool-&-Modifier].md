@@ -8,3 +8,7 @@ Apply it once after :
 * Making a grid from a subdivided quad or any manually made grid
 
 As a consequence this simplifies greatly the workflow, especially if you want to convert your subsurf models to SurfacePsycho
+
+<!-- wiki-nav -->
+[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Raise-or-Lower-Degree-Bezier-[Modifier]) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Set-Patch-Instance-Type-[Node-Group])
+<!-- wiki-nav -->

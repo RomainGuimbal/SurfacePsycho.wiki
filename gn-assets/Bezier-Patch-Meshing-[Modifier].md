@@ -16,3 +16,7 @@ It generates an attribute "SP_Normals" you can reuse directly in your materials 
 ## Smooth shading
 Apply it the standard blender way. 
 > Smooth shading is enabled if the first face of the control grid is shaded smooth
+
+<!-- wiki-nav -->
+[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/6.-Tips-for-better-workflow) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Blend-Surfaces-[Modifier])
+<!-- wiki-nav -->

@@ -20,3 +20,7 @@ It replaces globaly any node you specify by its name.
 > - Click ok
 >
 > If you have more versions "mod" "mod.001" "mod.002"..., the best is to rename the version you want to keep with no suffix and use ".*" suffix on the target to replace all others at once
+
+<!-- wiki-nav -->
+[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Blend-Surfaces-[Modifier]) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Compound-Meshing-[Modifier])
+<!-- wiki-nav -->

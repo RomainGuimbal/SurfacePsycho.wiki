@@ -19,3 +19,7 @@
 > Ignores N-gons and triangles
 
 > Not yet accurate and precisely continuous
+
+<!-- wiki-nav -->
+[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Set-Patch-Instance-Type-[Node-Group]) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Trimming-Surfaces)
+<!-- wiki-nav -->

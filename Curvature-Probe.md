@@ -7,3 +7,7 @@ Be aware it depends on mesh resolution of your patches. The sample radius is the
 To chose a surface to probe use the eyedropper on 1 or 2 objects or chose a collection (or do both).
 
 ![Curvature probe modifier](https://github.com/RomainGuimbal/SurfacePsycho/assets/39882829/c3a4080b-9207-4548-95da-94b55953a4ff)
+
+<!-- wiki-nav -->
+[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Crown-Curve-[Modifier]) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Displace-Bezier-Patch-Control-Grid[Modifier])
+<!-- wiki-nav -->

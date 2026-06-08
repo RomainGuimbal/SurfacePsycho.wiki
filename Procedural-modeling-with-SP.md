@@ -8,3 +8,7 @@
 
 ## Tips
 Look at pre-made shapes in the assets. They are examples for how to make procedural setups.
+
+<!-- wiki-nav -->
+[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Offset-Precisely-[Modifier]) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Raise-or-Lower-Degree-Bezier-[Modifier])
+<!-- wiki-nav -->

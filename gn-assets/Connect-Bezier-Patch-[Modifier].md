@@ -13,3 +13,6 @@ Tension has no effect under G0 continuity.
 
 https://github.com/user-attachments/assets/cdd76b95-3ddc-4260-ba1d-b9c22006b305
 
+<!-- wiki-nav -->
+[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Compound-Meshing-[Modifier]) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Crop-or-Extend-Patch-[Modifier])
+<!-- wiki-nav -->
