@@ -106,7 +106,7 @@ def process_files(wiki_dir: Path, base_url: str) -> None:
 
 def main() -> None:
     base_url = "https://github.com/RomainGuimbal/SurfacePsycho/wiki/"
-    wiki_dir = Path(__file__).parent.resolve()
+    wiki_dir = Path(__file__).parent.parent.resolve()
 
     if not wiki_dir.is_dir():
         print(f"Error: '{wiki_dir}' is not a directory.")
