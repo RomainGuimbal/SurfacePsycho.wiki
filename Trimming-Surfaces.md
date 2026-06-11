@@ -7,5 +7,5 @@ To quickly add a trim contour use the following button in the SP N panel :
 Trim contours in SurfacePsycho are defined with the [wire system](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Editing-Wires). The wires are projected over the X-Y plane of the object. The X axis represents the U axis and Y the V axis.
 
 <!-- wiki-nav -->
-[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SubD-to-Compound-[Modifier])
+[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP_Curvature)
 <!-- wiki-nav -->

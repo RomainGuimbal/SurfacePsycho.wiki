@@ -9,5 +9,5 @@ Most of the editing is done by classic Blender mesh editing and `Shift + F` to a
 # Toggle endpoint
 
 <!-- wiki-nav -->
-[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Displace-Bezier-Patch-Control-Grid[Modifier]) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Exact-Normals)
+[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Curvature-Probe) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Exact-Normals)
 <!-- wiki-nav -->

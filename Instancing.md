@@ -7,5 +7,5 @@ Surface Psycho supports collection instances at export under certain restriction
 TODO
 
 <!-- wiki-nav -->
-[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Home) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Isoparametri-Curve-[Modifier])
+[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Home) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Procedural-modeling-with-SP)
 <!-- wiki-nav -->
