@@ -103,7 +103,7 @@ def update_modifiers_tools_file():
     return True
 
 
-if __name__ == '__main__':
+def generate_links():
     print("Modifier Links Generator")
     print("-" * 50)
     
@@ -123,3 +123,6 @@ if __name__ == '__main__':
         print("\n✓ Generation complete!")
     else:
         print("\n✗ Generation failed!")
+
+if __name__ == '__main__':
+    generate_links()

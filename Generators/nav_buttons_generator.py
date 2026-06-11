@@ -104,7 +104,7 @@ def process_files(wiki_dir: Path, base_url: str) -> None:
  
     print(f"\nDone — navigation added to {len(md_files)} file(s).")
 
-def generate() -> None:
+def generate_nav_buttons() -> None:
     base_url = "https://github.com/RomainGuimbal/SurfacePsycho/wiki/"
     wiki_dir = Path(__file__).parent.parent.resolve()
 
@@ -117,4 +117,4 @@ def generate() -> None:
     process_files(wiki_dir, base_url)
 
 if __name__ == "__main__":
-    generate()
+    generate_nav_buttons()

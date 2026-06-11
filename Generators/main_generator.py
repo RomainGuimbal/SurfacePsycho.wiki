@@ -1,7 +1,8 @@
 from pathlib import Path
 import sys
 import os
-from .nav_buttons_generator import generate
+from .nav_buttons_generator import generate_nav_buttons
+from .modifiers_links_generator import generate_links
 
 # PATHS
 # ----------------------------------------------------------
@@ -33,5 +34,9 @@ for asset in ASSET_NODE_GROUPS:
         file = open(path, "w")
 
 
-generate()
+
+generate_links()
+
+
+generate_nav_buttons()
 # ideally, they would follow hierarchy :/
