@@ -1,5 +1,6 @@
 from pathlib import Path
 import sys
+import os
 
 PATH_TO_ASSET_ENUMS = Path(__file__).parent.parent.parent.resolve() / "SurfacePsycho/assets"
 if not PATH_TO_ASSET_ENUMS.is_dir():
@@ -13,9 +14,13 @@ wiki_assets = wiki_dir / "gn-assets"
 if not wiki_assets.is_dir():
     print(f"Error: '{wiki_assets}' is not a directory.")
 
+
+existing_files = [name[:-3]
+             for root, dirs, files in os.walk(wiki_assets)
+             for name in files
+             if name.endswith((".md"))]
+
 for asset in ASSET_NODE_GROUPS:
-    path = wiki_assets / f"{asset}.md"
-    try:
-        file = open(path, 'r')
-    except IOError:
+    if asset not in existing_files :
+        path = wiki_assets / f"{asset}.md"
         file = open(path, 'w')

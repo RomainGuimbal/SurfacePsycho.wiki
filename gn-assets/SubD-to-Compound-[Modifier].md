@@ -21,5 +21,5 @@
 > Not yet accurate and precisely continuous
 
 <!-- wiki-nav -->
-[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Set-Patch-Instance-Type-[Node-Group]) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Trimming-Surfaces)
+[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP_Curvature) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Trimming-Surfaces)
 <!-- wiki-nav -->
