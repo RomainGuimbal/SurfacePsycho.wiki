@@ -7,7 +7,7 @@ from .modifiers_links_generator import generate_links
 # PATHS
 # ----------------------------------------------------------
 PATH_TO_ASSET_ENUMS = (
-    Path(__file__).parent.parent.parent.resolve() / "SurfacePsycho/assets"
+    Path(__file__).parent.parent.parent.resolve() / "SurfacePsycho/common"
 )
 if not PATH_TO_ASSET_ENUMS.is_dir():
     print(f"Error: '{PATH_TO_ASSET_ENUMS}' is not a directory.")

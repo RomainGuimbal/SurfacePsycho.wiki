@@ -54,7 +54,7 @@ def generate_modifier_links():
         url_name = format_url_name(filename)
         # Remove .md to get display name
         display_name = filename.replace('.md', '')
-        link = f"* [`{display_name}`](https://github.com/RomainGuimbal/SurfacePsycho/wiki/{url_name})"
+        link = f"[`{display_name}`](https://github.com/RomainGuimbal/SurfacePsycho/wiki/{url_name})"
         links.append(link)
     
     return links
