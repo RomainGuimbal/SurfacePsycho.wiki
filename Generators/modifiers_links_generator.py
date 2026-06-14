@@ -126,7 +126,7 @@ def update_modifiers_tools_file():
     generated_individual = generated_individual.rstrip()
 
     # Replace entire Individual Modifiers block up to the next major section
-    individual_pattern = r'# Individual Modifiers, Node groups and Tools\n(.*?)(?=\n\n\n# *)'
+    individual_pattern = r'# Individual Modifiers, Node groups and Tools\n(.*?)(?=\n<!-- Section end -->)'
     content = re.sub(
         individual_pattern,
         generated_individual,
