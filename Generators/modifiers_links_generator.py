@@ -24,7 +24,7 @@ def format_url_name(filename):
 
 
 def get_all_modifier_files():
-    """Get all .md files from gn-assets folder (excluding subdirectories for now)."""
+    """Get all .md files from gn-assets folder, including subfolders."""
     workspace_root = get_workspace_root()
     gn_assets_path = workspace_root / 'gn-assets'
     
@@ -32,32 +32,48 @@ def get_all_modifier_files():
         print(f"Error: gn-assets folder not found at {gn_assets_path}")
         return []
     
-    # Get all .md files in the root of gn-assets (not in subdirectories)
     files = []
-    for file in sorted(gn_assets_path.glob('*.md')):
+    for file in sorted(gn_assets_path.rglob('*.md')):
         if file.is_file():
-            files.append(file.name)
+            files.append(file)
     
     return files
 
 
+def get_category_name(file_path, gn_assets_path):
+    """Return the top-level category name for a file path."""
+    try:
+        relative_parent = file_path.parent.relative_to(gn_assets_path)
+    except ValueError:
+        return 'Uncategorized'
+    if relative_parent.parts:
+        return relative_parent.parts[0]
+    return 'Uncategorized'
+
+
 def generate_modifier_links():
-    """Generate markdown links for all modifiers."""
+    """Generate markdown links for all modifiers grouped by category."""
+    workspace_root = get_workspace_root()
+    gn_assets_path = workspace_root / 'gn-assets'
     files = get_all_modifier_files()
     
     if not files:
         print("No .md files found in gn-assets folder")
-        return []
+        return {}
     
-    links = []
-    for filename in files:
-        url_name = format_url_name(filename)
-        # Remove .md to get display name
-        display_name = filename.replace('.md', '')
+    grouped_links = {}
+    for file_path in files:
+        category = get_category_name(file_path, gn_assets_path)
+        display_name = file_path.stem
+        url_name = format_url_name(display_name)
         link = f"* [`{display_name}`](https://github.com/RomainGuimbal/SurfacePsycho/wiki/{url_name})"
-        links.append(link)
+        grouped_links.setdefault(category, []).append((display_name, link))
     
-    return links
+    for category, links in grouped_links.items():
+        grouped_links[category] = sorted(links, key=lambda item: item[0].lower())
+    grouped_links = dict(sorted(grouped_links.items(), key=lambda pair: pair[0].lower()))
+    
+    return grouped_links
 
 
 def update_modifiers_tools_file():
@@ -69,24 +85,23 @@ def update_modifiers_tools_file():
         print(f"Error: {md_file} not found")
         return False
     
-    # Generate the links
-    links = generate_modifier_links()
-    if not links:
+    grouped_links = generate_modifier_links()
+    if not grouped_links:
         print("No links generated")
         return False
     
-    # Read the current file
     with open(md_file, 'r', encoding='utf-8') as f:
         content = f.read()
     
-    # Create the new content for the Individual Modifiers section
-    generated_content = "# Individual Modifiers, Node groups and Tools\n"
-    generated_content += "\n".join(links) + "\n"
+    generated_content = "# Individual Modifiers, Node groups and Tools\n\n"
+    for category, links in grouped_links.items():
+        if category != 'Uncategorized':
+            generated_content += f'## {category}\n'
+        for _, link in links:
+            generated_content += f'{link}\n'
+        generated_content += '\n'
     
-    # Find and replace the "Individual Modifiers" section
-    # Pattern to match from "# Individual Modifiers..." to the next "# Meshing Modifiers"
     pattern = r'# Individual Modifiers, Node groups and Tools\n(.*?)(?=\n# Meshing Modifiers)'
-    
     new_content = re.sub(
         pattern,
         generated_content.rstrip(),
@@ -94,12 +109,12 @@ def update_modifiers_tools_file():
         flags=re.DOTALL
     )
     
-    # Write back to file
     with open(md_file, 'w', encoding='utf-8') as f:
         f.write(new_content)
     
+    total_links = sum(len(links) for links in grouped_links.values())
     print(f"✓ Successfully updated {md_file}")
-    print(f"✓ Generated {len(links)} modifier links")
+    print(f"✓ Generated {total_links} modifier links")
     return True
 
 
@@ -107,14 +122,21 @@ def generate_links():
     print("Modifier Links Generator")
     print("-" * 50)
     
-    # Show what will be generated
-    links = generate_modifier_links()
-    print(f"\nFound {len(links)} modifier files in gn-assets/\n")
+    grouped_links = generate_modifier_links()
+    total = sum(len(links) for links in grouped_links.values())
+    print(f"\nFound {total} modifier files in gn-assets/\n")
     print("Sample links:")
-    for link in links[:3]:
-        print(link)
-    if len(links) > 3:
-        print(f"... and {len(links) - 3} more\n")
+    sample_count = 0
+    for category, links in grouped_links.items():
+        for _, link in links:
+            if sample_count >= 3:
+                break
+            print(link)
+            sample_count += 1
+        if sample_count >= 3:
+            break
+    if total > 3:
+        print(f"... and {total - 3} more\n")
     
     # Update the file
     success = update_modifiers_tools_file()
