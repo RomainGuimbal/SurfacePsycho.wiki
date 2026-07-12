@@ -2,7 +2,7 @@
 ## *Welcome to Documentation !*
 
 > [!NOTE]
-> This documentation is very incomplete. If you have any knowledge with the add-on, please join the [Discord↗️](https://discord.gg/zUmFejwV8G) to help on the writing.
+> This documentation is incomplete. If you have any knowledge with the add-on, please join the [Discord↗️](https://discord.gg/zUmFejwV8G) to help on the writing.
 
 SurfacePsycho is made of : 
    * An asset library with **GeometryNodes modifiers** and STEP shapes
