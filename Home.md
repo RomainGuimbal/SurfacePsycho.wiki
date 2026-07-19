@@ -19,9 +19,11 @@ SurfacePsycho is made of :
 
 ## [5. Macros, Operators and Other Features](https://github.com/RomainGuimbal/SurfacePsycho/wiki/5.-Macros,-Operators-and-Other-Features)
 
-## [6. Tips for better workflow](https://github.com/RomainGuimbal/SurfacePsycho/wiki/6.-Tips-for-better-workflow)
+## [6. Keymap](https://github.com/RomainGuimbal/SurfacePsycho/wiki/6.-Keymap)
 
-## [7. Video Demos and Tutorials ↗️](https://www.youtube.com/playlist?list=PLsTbL26zgwpI6m0qrpZZFmrgf3PaFzuiq)
+## [7. Workflow Tips](https://github.com/RomainGuimbal/SurfacePsycho/wiki/7.-Workflow-Tips)
+
+## [8. Video Demos and Tutorials ↗️](https://www.youtube.com/playlist?list=PLsTbL26zgwpI6m0qrpZZFmrgf3PaFzuiq)
 
 <!-- wiki-nav -->
 [← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Explode-Compound) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Instancing)
