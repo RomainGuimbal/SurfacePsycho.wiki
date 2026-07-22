@@ -7,7 +7,7 @@ The enabled, it gives you several overlays and shortcuts to speedup your workflo
 
 ## Overlays
 ### Segment Selection
-- In Object mode, segment are highlighted at cursor hover and selected at `Left Click`. `Shift` + `Left Click` for multiple selections.
+- In Object mode, segment are highlighted at cursor hover and selected at `Ctrl`+`Left Click`. `Ctrl`+`Shift`+`Left Click` for multiple selections.
 - In Edit mode, vertices tagged as Endpoints are shown with a black square.
 
 ## Keymap
