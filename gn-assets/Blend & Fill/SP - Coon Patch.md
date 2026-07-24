@@ -5,5 +5,5 @@ Coon patches allow to fill a square of 4 Bezier segments. Used on directly on a 
 2. A 4 edges wire : in this case it generate the grid
 
 <!-- wiki-nav -->
-[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Convert-Flat-Patch-to-Bezier-Patch) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Copy-Geometry)
+[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Convert-Flat-Patch-to-Bezier-Patch) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Copy-Compound-Nearest-Edges)
 <!-- wiki-nav -->

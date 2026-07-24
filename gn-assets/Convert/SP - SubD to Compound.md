@@ -21,5 +21,5 @@
 > Not yet accurate and precisely continuous
 
 <!-- wiki-nav -->
-[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Split-to-Patches) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Surface-of-Extrusion-Meshing)
+[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Square-Fill) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Surface-of-Extrusion-Meshing)
 <!-- wiki-nav -->

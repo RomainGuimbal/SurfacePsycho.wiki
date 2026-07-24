@@ -13,5 +13,5 @@ The enabled, it gives you several overlays and shortcuts to speedup your workflo
 A specific [keymap](https://github.com/RomainGuimbal/SurfacePsycho/wiki/6.-Keymap) is toggled by the tool. It tries to minimize overlaps with Blender default keys you usually need for surface editing.
 
 <!-- wiki-nav -->
-[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Interval-Curve) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Trimming-Surfaces)
+[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Continuity-Analysis) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP_Curvature)
 <!-- wiki-nav -->

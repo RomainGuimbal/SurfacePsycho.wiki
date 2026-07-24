@@ -10,5 +10,5 @@
 Look at pre-made shapes in the assets. They are examples for how to make procedural setups.
 
 <!-- wiki-nav -->
-[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Instancing) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Adjust-Revolution-Sweep-Angle)
+[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Instancing) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Add-Shape-to-Compound)
 <!-- wiki-nav -->

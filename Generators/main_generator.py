@@ -1,8 +1,8 @@
 from pathlib import Path
 import sys
 import os
-from .nav_buttons_generator import generate_nav_buttons
-from .modifiers_links_generator import generate_links
+from nav_buttons_generator import generate_nav_buttons
+from modifiers_links_generator import generate_links
 
 # PATHS
 # ----------------------------------------------------------

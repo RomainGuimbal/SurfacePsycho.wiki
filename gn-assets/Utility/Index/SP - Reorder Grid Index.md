@@ -12,5 +12,5 @@ Apply it once after :
 As a consequence this simplifies greatly the workflow, especially if you want to convert your mesh models to SurfacePsycho
 
 <!-- wiki-nav -->
-[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Reorder-Curve-Selection) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Reproject-Ellipse-Arcs-Ends)
+[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Reorder-Curve-Selection) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Reparametrize-Bezier-Patch)
 <!-- wiki-nav -->
