@@ -4,7 +4,6 @@ The modifier must be placed after the mesher.
 Tutorial :
 https://youtu.be/RVcfMlx1dmE?si=_4p5ZtTlbY4eKku3
 
-
 <!-- wiki-nav -->
-[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Continuities-between-Segments) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Convert-Circles-and-Ellipses-to-Splines)
+[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Blend-Curve) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Flatten-Patch-Side)
 <!-- wiki-nav -->
