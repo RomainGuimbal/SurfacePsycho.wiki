@@ -1,6 +1,6 @@
 Blend surfaces make a continuous surface between two target segment (from curve or surfaces).
 
-
+> ⚠️ Obsolete video. Use edge selection and `Ctrl`+`B` for faster blend
 https://github.com/user-attachments/assets/2b16991e-7e94-4657-ae0f-64c0f4b82cec
 
 
