@@ -7,7 +7,9 @@
    - Each shape instance must contain exactly what other SP object meshes contain : Some control geometry with some attributes on it
 
 ## Tips
-Look at pre-made shapes in the assets. They are examples for how to make procedural setups.
+- Look at pre-made shapes in the assets. They are examples for how to make procedural setups.
+- Use vertices indices to select and move them
+- `SP - Grid coordinates` node gives you the row and column index of points
 
 <!-- wiki-nav -->
 [← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Instancing) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Add-Shape-to-Compound)
