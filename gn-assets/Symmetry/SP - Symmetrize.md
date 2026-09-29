@@ -17,5 +17,5 @@ For local symmetry. Symmetrizes only the control points selected by the factor
 Symmetrizes the selected segment
 
 <!-- wiki-nav -->
-[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Switch-Curve-Direction) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Toroidal-Meshing)
+[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Switch-Curve-Direction) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Text-to-Compound)
 <!-- wiki-nav -->

@@ -1,5 +1,5 @@
 
 
 <!-- wiki-nav -->
-[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Surface-of-Revolution-Meshing) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Symmetrize)
+[← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Sweep) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/SP---Symmetrize)
 <!-- wiki-nav -->
