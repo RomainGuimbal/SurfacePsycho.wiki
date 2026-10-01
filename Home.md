@@ -11,7 +11,7 @@ SurfacePsycho is made of :
 
 ## [1. Install and Setup](https://github.com/RomainGuimbal/SurfacePsycho/wiki/1.-Install-and-Setup)
 
-## [2. Objects](https://github.com/RomainGuimbal/SurfacePsycho/wiki/2.-Objects)
+## [2. Understand SP Objects](https://github.com/RomainGuimbal/SurfacePsycho/wiki/2.-Understand-SP-Objects)
 
 ## [3. Modifiers and Tools](https://github.com/RomainGuimbal/SurfacePsycho/wiki/3.-Modifers-and-Tools)
 
