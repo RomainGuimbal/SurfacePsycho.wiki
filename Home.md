@@ -27,6 +27,8 @@ SurfacePsycho is made of :
 
 ### [9. Sample Files ↗️](https://github.com/RomainGuimbal/SurfacePsycho-Sample-Files)
 
+### [10. About](https://github.com/RomainGuimbal/SurfacePsycho/wiki/4.-About)
+
 <!-- wiki-nav -->
 [← Previous](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Explode-Compound) &nbsp;|&nbsp; [Next →](https://github.com/RomainGuimbal/SurfacePsycho/wiki/Instancing)
 <!-- wiki-nav -->
