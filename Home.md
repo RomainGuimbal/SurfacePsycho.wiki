@@ -4,11 +4,6 @@
 > [!NOTE]
 > This documentation is incomplete. If you have any knowledge with the add-on, please join the [Discord↗️](https://discord.gg/zUmFejwV8G) to help on the writing.
 
-SurfacePsycho is made of : 
-   * An asset library of **GeometryNodes modifiers** and some shapes presets
-   * A CAD file importer and exporter
-   * Some buttons for efficiency (`N panel > Item > SurfacePsycho`)
-
 ### [1. Install and Setup](https://github.com/RomainGuimbal/SurfacePsycho/wiki/1.-Install-and-Setup)
 
 ### [2. Understand SP Objects](https://github.com/RomainGuimbal/SurfacePsycho/wiki/2.-Understand-SP-Objects)
